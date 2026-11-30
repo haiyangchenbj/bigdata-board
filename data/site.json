@@ -2,11 +2,11 @@
  "meta": {
   "source": "腾讯云大数据 微信公众号",
   "subtitle": "内容营销参考看板（内部参考）· 严格限定腾讯云大数据官方发布渠道",
-  "updated": "2026-10-26",
-  "range": "2024-02-07 ~ 2026-10-22",
+  "updated": "2026-11-30",
+  "range": "2024-02-07 ~ 2026-11-24",
   "counts": {
-   "total": 180,
-   "withLink": 173,
+   "total": 189,
+   "withLink": 182,
    "noLink": 7
   },
   "sourceChannels": [
@@ -5151,7 +5151,7 @@
    ],
    "dates": {
     "community": "2026-07-03",
-    "weixin": "2026-07-03"
+    "weixin": "2026-07-26"
    },
    "firstDate": "2026-07-03",
    "prevDate": "2026-07-06"
@@ -6301,6 +6301,299 @@
     "community": "2026-10-22"
    },
    "firstDate": "2026-10-22"
+  },
+  {
+   "id": "2026-10-26-181",
+   "title": "直播预告｜WorkBuddy同源数据智能体工作台DataBuddy全新升级！",
+   "topic": "直播预告｜WorkBuddy同源数据智能体工作台DataBuddy全新升级！",
+   "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
+   "tags": [
+    "品牌发布",
+    "Data+AI",
+    "DIOps",
+    "智能体"
+   ],
+   "productCenter": "wedata",
+   "product": "DataBuddy",
+   "date": "2026-10-26",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2768888",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "DataBuddy"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "community": "2026-10-26"
+   },
+   "firstDate": "2026-10-26"
+  },
+  {
+   "id": "2026-10-27-182",
+   "title": "腾讯云+TBDS+智算平台：多模态数据处理与机器学习一体化实践",
+   "topic": "+TBDS+智算平台：多模态数据处理与机器学习一体化实践",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2026-10-27",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2770113",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "community": "2026-10-27"
+   },
+   "firstDate": "2026-10-27"
+  },
+  {
+   "id": "2026-10-30-183",
+   "title": "腾讯云发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
+   "topic": "发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "wedata",
+   "product": "DataBuddy",
+   "date": "2026-10-30",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2772680",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "DataBuddy",
+    "DLC"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata",
+    "base"
+   ],
+   "dates": {
+    "community": "2026-10-30"
+   },
+   "firstDate": "2026-10-30"
+  },
+  {
+   "id": "2026-11-09-184",
+   "title": "腾讯云推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
+   "topic": "推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "base",
+   "product": "TCLake",
+   "date": "2026-11-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2779862",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "TCLake"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "community": "2026-11-09"
+   },
+   "firstDate": "2026-11-09"
+  },
+  {
+   "id": "2026-11-13-185",
+   "title": "DataBuddy在赛迪、沙利文Data Agent市场报告中位列双榜第一！",
+   "topic": "DataBuddy在赛迪、沙利文Data Agent市场报告中位列双榜第一！",
+   "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
+   "tags": [
+    "品牌发布",
+    "Data+AI",
+    "DIOps",
+    "智能体"
+   ],
+   "productCenter": "wedata",
+   "product": "DataBuddy",
+   "date": "2026-11-13",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2783334",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "DataBuddy"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "community": "2026-11-13"
+   },
+   "firstDate": "2026-11-13"
+  },
+  {
+   "id": "2026-11-16-186",
+   "title": "物理AI圆桌实录：机器人该用什么大脑，数据飞轮如何转起来？",
+   "topic": "物理AI圆桌实录：机器人该用什么大脑，数据飞轮如何转起来？",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2026-11-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2785252",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "community": "2026-11-16"
+   },
+   "firstDate": "2026-11-16"
+  },
+  {
+   "id": "2026-11-18-187",
+   "title": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
+   "topic": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "base",
+   "product": "DLC",
+   "date": "2026-11-18",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2787163",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "DLC",
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base",
+    "wedata"
+   ],
+   "dates": {
+    "community": "2026-11-18"
+   },
+   "firstDate": "2026-11-18"
+  },
+  {
+   "id": "2026-11-19-188",
+   "title": "腾讯云AI Native数据平台功能发布合集【10月】",
+   "topic": "AI Native数据平台功能发布合集【10月】",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "base",
+   "product": "EMR",
+   "date": "2026-11-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2788718",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "EMR",
+    "TCHouse-C"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "community": "2026-11-19"
+   },
+   "firstDate": "2026-11-19"
+  },
+  {
+   "id": "2026-11-24-189",
+   "title": "从模型文件到生产服务：腾讯云TBDS统一推理服务平台的企业实践",
+   "topic": "从模型文件到生产服务：腾讯云TBDS统一推理服务平台的企业实践",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2026-11-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2792665",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "community": "2026-11-24"
+   },
+   "firstDate": "2026-11-24"
   }
  ]
 }
