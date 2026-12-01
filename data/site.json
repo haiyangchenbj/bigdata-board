@@ -1129,12 +1129,12 @@
    "id": "2025-02-01-025",
    "title": "deepseek+ 传播：es rag应用",
    "topic": "deepseek+ 传播：es rag应用",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、自媒体",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云、自媒体",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "自研内核",
+    "向量检索",
+    "RAG"
    ],
    "productCenter": "base",
    "product": "ES",
@@ -1296,12 +1296,12 @@
    "id": "2025-02-24-030",
    "title": "deepseek+ 传播：chatbi",
    "topic": "deepseek+ 传播：chatbi",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、腾讯云大数据",
+   "summary": "基于大模型的对话式数据分析助手（NL2SQL）　渠道：腾讯云、腾讯云大数据",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "对话式BI",
+    "NL2SQL",
+    "自然语言分析"
    ],
    "productCenter": "wedata",
    "product": "ChatBI",
@@ -2125,12 +2125,12 @@
    "id": "2025-05-23-055",
    "title": "【专家说】游欣：国产大数据平台建设实践",
    "topic": "游欣：国产大数据平台建设实践",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：金融云，大数据",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：金融云，大数据",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "私有化",
+    "信创",
+    "湖仓一体"
    ],
    "productCenter": "tbds",
    "product": "TBDS",
@@ -2525,12 +2525,12 @@
    "id": "2025-06-16-067",
    "title": "腾讯云对话CIO 中国五环用TCHouse、TBDS构建企业级数据中台。【视频】",
    "topic": "对话CIO 中国五环用TCHouse、TBDS构建企业级数据中台。【视频】",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、腾讯大数据视频号",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云、腾讯大数据视频号",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "私有化",
+    "信创",
+    "湖仓一体"
    ],
    "productCenter": "tbds",
    "product": "TCHouse",
@@ -2691,12 +2691,12 @@
    "id": "2025-06-20-072",
    "title": "降本30%，提速2小时！腾讯云助力火花思维大数据引擎”换挡“升级",
    "topic": "降本30%，提速2小时！腾讯云助力火花思维大数据引擎”换挡“升级",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
+   "summary": "自研高性能向量化查询引擎（Spark 无感加速，TPCDS 2.7x）　渠道：腾讯云大数据",
    "tags": [
     "客户案例",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "向量化引擎",
+    "Spark加速",
+    "TPCDS 2.7x"
    ],
    "productCenter": "base",
    "product": "Meson",
@@ -2821,12 +2821,12 @@
    "id": "2025-07-04-076",
    "title": "专家说】张帆：AI 时代下的金融大数据构建——深度解析 Data+AI 金融行业探索路径",
    "topic": "专家说】张帆：AI 时代下的金融大数据构建——深度解析 Data+AI 金融行业探索路径",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，金融",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据，金融",
    "tags": [
     "客户案例",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "私有化",
+    "信创",
+    "湖仓一体"
    ],
    "productCenter": "tbds",
    "product": "TBDS",
@@ -4544,12 +4544,12 @@
    "id": "2026-04-17-129",
    "title": "腾讯云大数据出海实践：一套架构支撑跨国企业的全球数据平台",
    "topic": "出海实践：一套架构支撑跨国企业的全球数据平台",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "数据智能平台",
+    "CPU+GPU混合调度",
+    "Meson引擎"
    ],
    "productCenter": "base",
    "product": "EMR",
@@ -4713,12 +4713,12 @@
    "id": "2026-05-21-134",
    "title": "腾讯云与 CCSA TC601 联合发布白皮书，提出 Data+AI 时代大数据平台融合创新演进路径",
    "topic": "与 CCSA TC601 联合发布白皮书，提出 Data+AI 时代大数据平台融合创新演进路径",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "私有化",
+    "信创",
+    "湖仓一体"
    ],
    "productCenter": "tbds",
    "product": "TBDS",
@@ -5058,12 +5058,12 @@
    "id": "2026-06-26-144",
    "title": "让数据平台为Agent而生：存储智能与下一代Agentic Lakehouse",
    "topic": "让数据平台为Agent而生：存储智能与下一代Agentic Lakehouse",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "多模态数据湖",
+    "AI数据底座",
+    "TCIceberg"
    ],
    "productCenter": "base",
    "product": "TCLake",
@@ -5584,12 +5584,12 @@
    "id": "2026-08-07-159",
    "title": "腾讯云AI Native数据平台功能发布合集【7月】",
    "topic": "AI Native数据平台功能发布合集【7月】",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "NL2SQL国内第一",
+    "数据分析智能体",
+    "BIRD-Bench"
    ],
    "productCenter": "base",
    "product": "TCDataAgent",
@@ -5654,12 +5654,12 @@
    "id": "2026-08-25-161",
    "title": "腾讯刷新TPC-DS世界纪录，100TB数据分析性能提升10倍",
    "topic": "刷新TPC-DS世界纪录，100TB数据分析性能提升10倍",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "Serverless",
+    "实时湖仓",
+    "Iceberg"
    ],
    "productCenter": "base",
    "product": "DLC",
@@ -5784,12 +5784,12 @@
    "id": "2026-09-01-165",
    "title": "AI Native数据湖的Spark+Ray一体化实践",
    "topic": "AI Native数据湖的Spark+Ray一体化实践",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "多模态数据湖",
+    "AI数据底座",
+    "TCIceberg"
    ],
    "productCenter": "base",
    "product": "TCLake",
@@ -5913,12 +5913,12 @@
    "id": "2026-09-07-169",
    "title": "腾讯云AI Native数据平台功能发布合集【8月】",
    "topic": "AI Native数据平台功能发布合集【8月】",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "数据智能平台",
+    "CPU+GPU混合调度",
+    "Meson引擎"
    ],
    "productCenter": "base",
    "product": "EMR",
@@ -5982,12 +5982,12 @@
    "id": "2026-09-10-171",
    "title": "Search AI Engine：腾讯云ES千亿级混合检索架构演进",
    "topic": "Search AI Engine：腾讯云ES千亿级混合检索架构演进",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "自研内核",
+    "向量检索",
+    "RAG"
    ],
    "productCenter": "base",
    "product": "ES",
@@ -6081,12 +6081,12 @@
    "id": "2026-09-18-174",
    "title": "ima基于腾讯云ES的千亿级AI知识库架构实践",
    "topic": "ima基于腾讯云ES的千亿级AI知识库架构实践",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "自研内核",
+    "向量检索",
+    "RAG"
    ],
    "productCenter": "base",
    "product": "ES",
@@ -6210,12 +6210,12 @@
    "id": "2026-10-19-178",
    "title": "腾讯云AI Native数据平台功能发布合集【9月】",
    "topic": "AI Native数据平台功能发布合集【9月】",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "自研内核",
+    "向量检索",
+    "RAG"
    ],
    "productCenter": "base",
    "product": "ES",
@@ -6370,12 +6370,12 @@
    "id": "2026-10-30-183",
    "title": "腾讯云发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
    "topic": "发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "Data+AI",
+    "DIOps",
+    "数据开发治理"
    ],
    "productCenter": "wedata",
    "product": "DataBuddy",
@@ -6404,12 +6404,12 @@
    "id": "2026-11-09-184",
    "title": "腾讯云推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
    "topic": "推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "多模态数据湖",
+    "AI数据底座",
+    "TCIceberg"
    ],
    "productCenter": "base",
    "product": "TCLake",
@@ -6500,12 +6500,12 @@
    "id": "2026-11-18-187",
    "title": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
    "topic": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "Serverless",
+    "实时湖仓",
+    "Iceberg"
    ],
    "productCenter": "base",
    "product": "DLC",
@@ -6534,12 +6534,12 @@
    "id": "2026-11-19-188",
    "title": "腾讯云AI Native数据平台功能发布合集【10月】",
    "topic": "AI Native数据平台功能发布合集【10月】",
-   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
    "tags": [
     "品牌发布",
-    "品牌综述",
-    "行业观点",
-    "Data+AI"
+    "数据智能平台",
+    "CPU+GPU混合调度",
+    "Meson引擎"
    ],
    "productCenter": "base",
    "product": "EMR",
