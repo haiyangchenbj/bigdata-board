@@ -2,17 +2,17 @@
  "meta": {
   "source": "腾讯云大数据 微信公众号",
   "subtitle": "内容营销参考看板（内部参考）· 严格限定腾讯云大数据官方发布渠道",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "range": "2024-02-07 ~ 2026-11-24",
   "counts": {
-   "total": 189,
-   "withLink": 182,
+   "total": 297,
+   "withLink": 290,
    "noLink": 7
   },
   "sourceChannels": [
    "企微排期文档底表（_content_plan_data.json，一手源，含公众号原文链接）",
    "腾讯云大数据 微信公众号（主发布渠道）",
-   "腾讯云开发者社区 / CSDN 官方账号（交叉验证）"
+   "腾讯云开发者社区 / CSDN 官方账号 cloudbigdata（交叉验证 + 官方发布渠道补录：排期底表未覆盖时段）"
   ],
   "note": "权威数据源为企微排期文档底表（腾讯云大数据内容营销排期），已发布条目带公众号原文链接（mp.weixin.qq.com/s/...），分类采用表内官方 product/category 口径。综合类为跨中心的腾讯云大数据层面内容（高于产品中心）。无原文链接的少量条目（视频号/外部媒体）留空，不指向社区或博客主页。"
  },
@@ -358,7 +358,73 @@
    "firstDate": "2024-02-07"
   },
   {
-   "id": "2024-04-23-002",
+   "id": "2024-02-29-002",
+   "title": "腾讯云大数据联合主办-Elastic Meetup 武汉站活动火热报名中！",
+   "topic": "联合主办-Elastic Meetup 武汉站活动火热报名中！",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-02-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/136385193",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-02-29"
+   },
+   "firstDate": "2024-02-29"
+  },
+  {
+   "id": "2024-04-12-003",
+   "title": "十倍性价比蜕变：腾讯云ES全新架构助力日志场景降本增效",
+   "topic": "十倍性价比蜕变：腾讯云ES全新架构助力日志场景降本增效",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "自研内核",
+    "向量检索",
+    "RAG"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-04-12",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/137701578",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-04-12"
+   },
+   "firstDate": "2024-04-12"
+  },
+  {
+   "id": "2024-04-23-004",
    "title": "2024IT市场权威榜单发布！腾讯云TBDS斩获两大奖项！",
    "topic": "2024IT市场权威榜单发布！腾讯云TBDS斩获两大奖项！",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -392,7 +458,40 @@
    "prevDate": "2024-04-24"
   },
   {
-   "id": "2024-05-11-003",
+   "id": "2024-04-29-005",
+   "title": "首家！腾讯云ES通过中国信通院检索增强生成（RAG）技术要求专项测试",
+   "topic": "首家！腾讯云ES通过中国信通院检索增强生成（RAG）技术要求专项测试",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-04-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/138332289",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-04-29"
+   },
+   "firstDate": "2024-04-29"
+  },
+  {
+   "id": "2024-05-11-006",
    "title": "腾讯云大数据TBDS数据湖荣获IDC金融领域最佳实践案例",
    "topic": "TBDS数据湖荣获IDC金融领域最佳实践案例",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -426,7 +525,502 @@
    "prevDate": "2024-05-13"
   },
   {
-   "id": "2024-06-13-004",
+   "id": "2024-05-20-007",
+   "title": "“数智话”技术沙龙第七期｜极“智”搜索，腾讯云大数据ES RAG应用实践分享 火热报名中！...",
+   "topic": "“数智话”技术沙龙第七期｜极“智”搜索，腾讯云大数据ES RAG应用实践分享 火热报名中！...",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-05-20",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139080578",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-05-20"
+   },
+   "firstDate": "2024-05-20"
+  },
+  {
+   "id": "2024-05-20-008",
+   "title": "入选IDC《数据要素全景研究 2024》，腾讯云大数据引领产业升级",
+   "topic": "入选IDC《数据要素全景研究 2024》，腾讯云大数据引领产业升级",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-05-20",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139084301",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-05-20"
+   },
+   "firstDate": "2024-05-20"
+  },
+  {
+   "id": "2024-05-20-009",
+   "title": "查收一份来自南极的Iceberg数据治理指南",
+   "topic": "查收一份来自南极的Iceberg数据治理指南",
+   "summary": "万亿级全场景异构数据源集成平台（Apache InLong）",
+   "tags": [
+    "品牌发布",
+    "数据集成",
+    "InLong",
+    "批流一体"
+   ],
+   "productCenter": "wedata",
+   "product": "DataInLong",
+   "date": "2024-05-20",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139079862",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "DataInLong",
+    "DLC"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata",
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-05-20"
+   },
+   "firstDate": "2024-05-20"
+  },
+  {
+   "id": "2024-05-24-010",
+   "title": "腾讯云ES Serverless x TKE，分钟级低门槛实现一站式可观测容器日志分析",
+   "topic": "ES Serverless x TKE，分钟级低门槛实现一站式可观测容器日志分析",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-05-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139188330",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-05-24"
+   },
+   "firstDate": "2024-05-24"
+  },
+  {
+   "id": "2024-05-24-011",
+   "title": "腾讯云副总裁黄世飞：持续投入“AI for data”，打造轻快易用智能大数据平台...",
+   "topic": "副总裁黄世飞：持续投入“AI for data”，打造轻快易用智能大数据平台...",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-05-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139188265",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-05-24"
+   },
+   "firstDate": "2024-05-24"
+  },
+  {
+   "id": "2024-05-24-012",
+   "title": "腾讯云大数据WeData在金融行业数据分类分级实践",
+   "topic": "WeData在金融行业数据分类分级实践",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-05-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139188011",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-05-24"
+   },
+   "firstDate": "2024-05-24"
+  },
+  {
+   "id": "2024-05-31-013",
+   "title": "一图揭秘｜腾讯云ES RAG如何支持微信读书实现“AI问书“?",
+   "topic": "一图揭秘｜腾讯云ES RAG如何支持微信读书实现“AI问书“?",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-05-31",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139364821",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-05-31"
+   },
+   "firstDate": "2024-05-31"
+  },
+  {
+   "id": "2024-05-31-014",
+   "title": "深入腾讯云TBDS：大规模HDFS集群优化实战",
+   "topic": "深入腾讯云TBDS：大规模HDFS集群优化实战",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-05-31",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139364354",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-05-31"
+   },
+   "firstDate": "2024-05-31"
+  },
+  {
+   "id": "2024-05-31-015",
+   "title": "腾讯云ChatBI：开启智能化BI时代的金钥匙",
+   "topic": "ChatBI：开启智能化BI时代的金钥匙",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "ChatBI",
+   "date": "2024-05-31",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139364439",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ChatBI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-05-31"
+   },
+   "firstDate": "2024-05-31"
+  },
+  {
+   "id": "2024-05-31-016",
+   "title": "腾讯云数据仓库 TCHouse-C 自研实时数据更新方案，性能提升超10倍！",
+   "topic": "数据仓库 TCHouse-C 自研实时数据更新方案，性能提升超10倍！",
+   "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）",
+   "tags": [
+    "品牌发布",
+    "OLAP",
+    "ClickHouse兼容",
+    "冷热分层"
+   ],
+   "productCenter": "base",
+   "product": "TCHouse-C",
+   "date": "2024-05-31",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139364445",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TCHouse-C"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-05-31"
+   },
+   "firstDate": "2024-05-31"
+  },
+  {
+   "id": "2024-06-07-017",
+   "title": "一图揭秘 | 腾讯云大数据如何帮助极光实现大数据平台架构优化?",
+   "topic": "一图揭秘 | 腾讯云大数据如何帮助极光实现大数据平台架构优化?",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-06-07",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139538618",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-06-07"
+   },
+   "firstDate": "2024-06-07"
+  },
+  {
+   "id": "2024-06-07-018",
+   "title": "中国唯一云厂商！腾讯云大数据入选Gartner®亚太区云数据库管理系统客户之声“客户之选”...",
+   "topic": "中国唯一云厂商！腾讯云大数据入选Gartner®亚太区云数据库管理系统客户之声“客户之选”...",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-06-07",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139538366",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-06-07"
+   },
+   "firstDate": "2024-06-07"
+  },
+  {
+   "id": "2024-06-07-019",
+   "title": "数智教育创新如何向未来？腾讯云与你探索革新之路",
+   "topic": "数智教育创新如何向未来？腾讯云与你探索革新之路",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-06-07",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139538846",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-06-07"
+   },
+   "firstDate": "2024-06-07"
+  },
+  {
+   "id": "2024-06-07-020",
+   "title": "腾讯云参编信通院DataOps2.0，助力企业高效数据开发与管理",
+   "topic": "参编信通院DataOps2.0，助力企业高效数据开发与管理",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-06-07",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139538247",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-06-07"
+   },
+   "firstDate": "2024-06-07"
+  },
+  {
+   "id": "2024-06-07-021",
+   "title": "解密腾讯云ChatBI：智能数据分析的未来",
+   "topic": "解密腾讯云ChatBI：智能数据分析的未来",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "ChatBI",
+   "date": "2024-06-07",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139538150",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ChatBI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-06-07"
+   },
+   "firstDate": "2024-06-07"
+  },
+  {
+   "id": "2024-06-13-022",
    "title": "自建迁移EMR实践案例",
    "topic": "自建迁移EMR实践案例",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -458,7 +1052,139 @@
    "firstDate": "2024-06-13"
   },
   {
-   "id": "2024-06-21-005",
+   "id": "2024-06-14-023",
+   "title": "腾讯云WeData全新升级：数据分类分级管理，构建数据安全屏障",
+   "topic": "WeData全新升级：数据分类分级管理，构建数据安全屏障",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-06-14",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139692914",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-06-14"
+   },
+   "firstDate": "2024-06-14"
+  },
+  {
+   "id": "2024-06-14-024",
+   "title": "让企业知识触手可及，乐享基于腾讯云ES的RAG应用实践",
+   "topic": "让企业知识触手可及，乐享基于腾讯云ES的RAG应用实践",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-06-14",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139699979",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-06-14"
+   },
+   "firstDate": "2024-06-14"
+  },
+  {
+   "id": "2024-06-21-025",
+   "title": "十大 Feature：腾讯云数据仓库TCHouse-D 2.0内核引擎全新升级",
+   "topic": "十大 Feature：腾讯云数据仓库TCHouse-D 2.0内核引擎全新升级",
+   "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）",
+   "tags": [
+    "品牌发布",
+    "实时数仓",
+    "Apache Doris",
+    "存算分离"
+   ],
+   "productCenter": "base",
+   "product": "TCHouse-D",
+   "date": "2024-06-21",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139873985",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TCHouse-D"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-06-21"
+   },
+   "firstDate": "2024-06-21"
+  },
+  {
+   "id": "2024-06-21-026",
+   "title": "直播预约 | 6月28日，腾讯云大数据高性能计算引擎重磅发布!",
+   "topic": "直播预约 | 6月28日，腾讯云大数据高性能计算引擎重磅发布!",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-06-21",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/139872686",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-06-21"
+   },
+   "firstDate": "2024-06-21"
+  },
+  {
+   "id": "2024-06-21-027",
    "title": "腾讯云流计算 Oceanus：新版弹性方案，助力实时业务降本超30%",
    "topic": "流计算 Oceanus：新版弹性方案，助力实时业务降本超30%",
    "summary": "企业级实时大数据分析平台（Apache Flink，亚秒延时）",
@@ -492,7 +1218,75 @@
    "prevDate": "2024-06-24"
   },
   {
-   "id": "2024-06-28-006",
+   "id": "2024-06-28-028",
+   "title": "AI时代的阅读革新！微信读书基于腾讯云ES的“AI问书”RAG最佳实践",
+   "topic": "AI时代的阅读革新！微信读书基于腾讯云ES的“AI问书”RAG最佳实践",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-06-28",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140055874",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-06-28"
+   },
+   "firstDate": "2024-06-28"
+  },
+  {
+   "id": "2024-06-28-029",
+   "title": "腾讯云TBDS+WeData企业级数据中台荣获IDC工业领域最佳实践案例",
+   "topic": "TBDS+WeData企业级数据中台荣获IDC工业领域最佳实践案例",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "Data+AI一体化",
+    "DIOps首家认证",
+    "数据治理"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-06-28",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140057195",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData",
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata",
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-06-28"
+   },
+   "firstDate": "2024-06-28"
+  },
+  {
+   "id": "2024-06-28-030",
    "title": "腾讯云首发大数据高性能计算引擎Meson，支持三大产品线性能升级",
    "topic": "首发大数据高性能计算引擎Meson，支持三大产品线性能升级",
    "summary": "自研高性能向量化查询引擎（Spark 无感加速，TPCDS 2.7x）",
@@ -525,7 +1319,633 @@
    "prevDate": "2024-07-01"
   },
   {
-   "id": "2024-08-16-007",
+   "id": "2024-07-05-031",
+   "title": "腾讯云大数据TBDS 助力国有大行一表通业务性能翻三倍！",
+   "topic": "TBDS 助力国有大行一表通业务性能翻三倍！",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-07-05",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140221827",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-07-05"
+   },
+   "firstDate": "2024-07-05"
+  },
+  {
+   "id": "2024-07-05-032",
+   "title": "腾讯云大数据连续三年蝉联中国大数据市场领导者象限",
+   "topic": "连续三年蝉联中国大数据市场领导者象限",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-07-05",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140224642",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-07-05"
+   },
+   "firstDate": "2024-07-05"
+  },
+  {
+   "id": "2024-07-09-033",
+   "title": "腾讯云BI助凌锋公益挖掘数据价值",
+   "topic": "BI助凌锋公益挖掘数据价值",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "腾讯云BI",
+   "date": "2024-07-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140295771",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "腾讯云BI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-07-09"
+   },
+   "firstDate": "2024-07-09"
+  },
+  {
+   "id": "2024-07-12-034",
+   "title": "最佳实践：基于腾讯云 ES 的机器学习功能，实现一站式 NLP 语义聚合",
+   "topic": "最佳实践：基于腾讯云 ES 的机器学习功能，实现一站式 NLP 语义聚合",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-07-12",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140392225",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-07-12"
+   },
+   "firstDate": "2024-07-12"
+  },
+  {
+   "id": "2024-07-19-035",
+   "title": "OpenAI 收购 Rockset：大模型如何使用 OLAP 赋能实时洞察业务场景",
+   "topic": "OpenAI 收购 Rockset：大模型如何使用 OLAP 赋能实时洞察业务场景",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-07-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140564725",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-07-19"
+   },
+   "firstDate": "2024-07-19"
+  },
+  {
+   "id": "2024-07-19-036",
+   "title": "腾讯云 ES 之日志分析新范式：10 倍性价比提升！基于 ES Serverless 完成审计日志溯源...",
+   "topic": "ES 之日志分析新范式：10 倍性价比提升！基于 ES Serverless 完成审计日志溯源...",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-07-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140565121",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-07-19"
+   },
+   "firstDate": "2024-07-19"
+  },
+  {
+   "id": "2024-07-19-037",
+   "title": "腾讯云 x Apache Doris，共同探索极速实时分析的极致体验｜Apache Doris Meetup@深圳站火热报名中！...",
+   "topic": "x Apache Doris，共同探索极速实时分析的极致体验｜Apache Doris Meetup@深圳站火热报名中！...",
+   "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）",
+   "tags": [
+    "品牌发布",
+    "实时数仓",
+    "Apache Doris",
+    "存算分离"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-07-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140563269",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-07-19"
+   },
+   "firstDate": "2024-07-19"
+  },
+  {
+   "id": "2024-07-19-038",
+   "title": "腾讯云大数据 TBDS 参编信通院《数据库发展研究报告》，引领数据湖仓创新",
+   "topic": "TBDS 参编信通院《数据库发展研究报告》，引领数据湖仓创新",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-07-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140566085",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-07-19"
+   },
+   "firstDate": "2024-07-19"
+  },
+  {
+   "id": "2024-07-19-039",
+   "title": "腾讯云联合中科软发布 “保险行业一体化大数据解决方案” 共筑保司数据基座...",
+   "topic": "联合中科软发布 “保险行业一体化大数据解决方案” 共筑保司数据基座...",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-07-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140566276",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-07-19"
+   },
+   "firstDate": "2024-07-19"
+  },
+  {
+   "id": "2024-07-26-040",
+   "title": "数据管理的成本，我们给打下来了！",
+   "topic": "数据管理的成本，我们给打下来了！",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-07-26",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140728504",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-07-26"
+   },
+   "firstDate": "2024-07-26"
+  },
+  {
+   "id": "2024-07-26-041",
+   "title": "腾讯云WeData Notebook：数据科学家的最佳拍档",
+   "topic": "WeData Notebook：数据科学家的最佳拍档",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-07-26",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140728096",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-07-26"
+   },
+   "firstDate": "2024-07-26"
+  },
+  {
+   "id": "2024-07-26-042",
+   "title": "腾讯云大数据与头部寿险“湖仓一体”实践荣获“金鼎奖”",
+   "topic": "与头部寿险“湖仓一体”实践荣获“金鼎奖”",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-07-26",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140728656",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-07-26"
+   },
+   "firstDate": "2024-07-26"
+  },
+  {
+   "id": "2024-07-26-043",
+   "title": "腾讯云流计算Oceanus：首创弹性包年包月集群，助力流量波动业务降本20%",
+   "topic": "流计算Oceanus：首创弹性包年包月集群，助力流量波动业务降本20%",
+   "summary": "企业级实时大数据分析平台（Apache Flink，亚秒延时）",
+   "tags": [
+    "品牌发布",
+    "实时计算",
+    "Flink",
+    "实时数仓"
+   ],
+   "productCenter": "wedata",
+   "product": "Oceanus",
+   "date": "2024-07-26",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140729154",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "Oceanus"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-07-26"
+   },
+   "firstDate": "2024-07-26"
+  },
+  {
+   "id": "2024-08-02-044",
+   "title": "腾讯云ES向量功能窥探系列（一）：混合搜索功能初探与自研特性增强",
+   "topic": "ES向量功能窥探系列（一）：混合搜索功能初探与自研特性增强",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-08-02",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140924637",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-08-02"
+   },
+   "firstDate": "2024-08-02"
+  },
+  {
+   "id": "2024-08-02-045",
+   "title": "腾讯云位居 IDC MarketScape 中国实时湖仓市场“领导者”类别",
+   "topic": "位居 IDC MarketScape 中国实时湖仓市场“领导者”类别",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-08-02",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/140924082",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-08-02"
+   },
+   "firstDate": "2024-08-02"
+  },
+  {
+   "id": "2024-08-09-046",
+   "title": "如何为超大型赛事直播构建“万亿级”日志与搜索平台？",
+   "topic": "如何为超大型赛事直播构建“万亿级”日志与搜索平台？",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "自研内核",
+    "向量检索",
+    "RAG"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-08-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141075747",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-08-09"
+   },
+   "firstDate": "2024-08-09"
+  },
+  {
+   "id": "2024-08-09-047",
+   "title": "腾讯云EMR智能洞察：让大数据应用分析更“Easy”",
+   "topic": "EMR智能洞察：让大数据应用分析更“Easy”",
+   "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
+   "tags": [
+    "品牌发布",
+    "存算分离",
+    "弹性伸缩",
+    "Meson引擎"
+   ],
+   "productCenter": "base",
+   "product": "EMR",
+   "date": "2024-08-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141087241",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "EMR"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-08-09"
+   },
+   "firstDate": "2024-08-09"
+  },
+  {
+   "id": "2024-08-09-048",
+   "title": "腾讯轻联iPaaS企微连接器重磅升级：全面解析三大场景，助力企业高效协同",
+   "topic": "轻联iPaaS企微连接器重磅升级：全面解析三大场景，助力企业高效协同",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-08-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141081052",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-08-09"
+   },
+   "firstDate": "2024-08-09"
+  },
+  {
+   "id": "2024-08-16-049",
+   "title": "助力降本增效，腾讯云大数据DLC推出智能洞察功能",
+   "topic": "助力降本增效，腾讯云大数据DLC推出智能洞察功能",
+   "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
+   "tags": [
+    "品牌发布",
+    "实时湖仓",
+    "Iceberg",
+    "Serverless"
+   ],
+   "productCenter": "base",
+   "product": "DLC",
+   "date": "2024-08-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141274755",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "DLC"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-08-16"
+   },
+   "firstDate": "2024-08-16"
+  },
+  {
+   "id": "2024-08-16-050",
    "title": "成本直降50%！为了做好leader，这位同学拼了！",
    "topic": "成本直降50%！为了做好leader，这位同学拼了！",
    "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）",
@@ -557,7 +1977,171 @@
    "firstDate": "2024-08-16"
   },
   {
-   "id": "2024-09-10-008",
+   "id": "2024-08-16-051",
+   "title": "腾讯云BI：从数据到商业智能与决策的“捷径”",
+   "topic": "BI：从数据到商业智能与决策的“捷径”",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "腾讯云BI",
+   "date": "2024-08-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141278882",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "腾讯云BI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-08-16"
+   },
+   "firstDate": "2024-08-16"
+  },
+  {
+   "id": "2024-08-16-052",
+   "title": "腾讯云WeData 在2023年中国数据治理平台市场增速第一",
+   "topic": "WeData 在2023年中国数据治理平台市场增速第一",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-08-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141272968",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-08-16"
+   },
+   "firstDate": "2024-08-16"
+  },
+  {
+   "id": "2024-08-23-053",
+   "title": "Forrester最新报告：腾讯云大数据轻联iPaaS连续三年获得满分",
+   "topic": "Forrester最新报告：腾讯云大数据轻联iPaaS连续三年获得满分",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-08-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141496191",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-08-23"
+   },
+   "firstDate": "2024-08-23"
+  },
+  {
+   "id": "2024-08-23-054",
+   "title": "日志分析新范式：手把手教你用Filebeat导入腾讯云ES",
+   "topic": "日志分析新范式：手把手教你用Filebeat导入腾讯云ES",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-08-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141491217",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-08-23"
+   },
+   "firstDate": "2024-08-23"
+  },
+  {
+   "id": "2024-08-23-055",
+   "title": "腾讯云WeData Notebook探索：从大数据迈向数据科学",
+   "topic": "WeData Notebook探索：从大数据迈向数据科学",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-08-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/141491332",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-08-23"
+   },
+   "firstDate": "2024-08-23"
+  },
+  {
+   "id": "2024-09-10-056",
    "title": "MNode大揭秘！腾讯云EMR如何实现免运维与计算成本降本超30%",
    "topic": "MNode大揭秘！腾讯云EMR如何实现免运维与计算成本降本超30%",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -591,7 +2175,469 @@
    "prevDate": "2024-09-11"
   },
   {
-   "id": "2024-10-16-009",
+   "id": "2024-09-10-057",
+   "title": "腾讯云大数据与云鼎科技达成战略合作 联合发布能源行业大数据解决方案",
+   "topic": "与云鼎科技达成战略合作 联合发布能源行业大数据解决方案",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-10",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142136300",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-10"
+   },
+   "firstDate": "2024-09-10"
+  },
+  {
+   "id": "2024-09-10-058",
+   "title": "腾讯云大数据海外市场规模3年增长超400%",
+   "topic": "海外市场规模3年增长超400%",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-10",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142113054",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-10"
+   },
+   "firstDate": "2024-09-10"
+  },
+  {
+   "id": "2024-09-10-059",
+   "title": "让数据在云上跑起来，长城人寿28业务系统全面打通",
+   "topic": "让数据在云上跑起来，长城人寿28业务系统全面打通",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-10",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142112844",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "综合"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-10"
+   },
+   "firstDate": "2024-09-10"
+  },
+  {
+   "id": "2024-09-19-060",
+   "title": "RAG风口十问：大数据与AI是价值落地还是过度炒作？",
+   "topic": "RAG风口十问：大数据与AI是价值落地还是过度炒作？",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142379002",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-19"
+   },
+   "firstDate": "2024-09-19"
+  },
+  {
+   "id": "2024-09-19-061",
+   "title": "实战 | 长城人寿：在“云”上搭建数据中台，构筑高质量发展新引擎",
+   "topic": "实战 | 长城人寿：在“云”上搭建数据中台，构筑高质量发展新引擎",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142413101",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "综合"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-19"
+   },
+   "firstDate": "2024-09-19"
+  },
+  {
+   "id": "2024-09-19-062",
+   "title": "腾讯云大数据公有云市场份额大幅提升，成为唯一实现增长厂商",
+   "topic": "公有云市场份额大幅提升，成为唯一实现增长厂商",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142433040",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-19"
+   },
+   "firstDate": "2024-09-19"
+  },
+  {
+   "id": "2024-09-19-063",
+   "title": "鹅厂“捐”出了个第一！",
+   "topic": "鹅厂“捐”出了个第一！",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "自研内核",
+    "向量检索",
+    "RAG"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-09-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142462354",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-09-19"
+   },
+   "firstDate": "2024-09-19"
+  },
+  {
+   "id": "2024-09-25-064",
+   "title": "【直播预告】大模型时代，腾讯云大数据的升级之路",
+   "topic": "大模型时代，腾讯云大数据的升级之路",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-25",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142536846",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-25"
+   },
+   "firstDate": "2024-09-25"
+  },
+  {
+   "id": "2024-09-25-065",
+   "title": "从数据湖到元数据湖——TBDS新一代元数据湖管理",
+   "topic": "从数据湖到元数据湖——TBDS新一代元数据湖管理",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-09-25",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142540335",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-09-25"
+   },
+   "firstDate": "2024-09-25"
+  },
+  {
+   "id": "2024-09-25-066",
+   "title": "腾讯云副总裁胡利明：金融大数据产品升级潮正在来临",
+   "topic": "副总裁胡利明：金融大数据产品升级潮正在来临",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-25",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142549401",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-25"
+   },
+   "firstDate": "2024-09-25"
+  },
+  {
+   "id": "2024-09-25-067",
+   "title": "腾讯云大数据：赋能千行百业，引领数据驱动增长",
+   "topic": "赋能千行百业，引领数据驱动增长",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-09-25",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142549920",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-09-25"
+   },
+   "firstDate": "2024-09-25"
+  },
+  {
+   "id": "2024-10-09-068",
+   "title": "RAG 实践：腾讯云ES&混元，十分钟构建你的专属 AI 助手",
+   "topic": "RAG 实践：腾讯云ES&混元，十分钟构建你的专属 AI 助手",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-10-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142831066",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-10-09"
+   },
+   "firstDate": "2024-10-09"
+  },
+  {
+   "id": "2024-10-09-069",
+   "title": "即将召开 | 大模型时代数据开发实践分享沙龙",
+   "topic": "即将召开 | 大模型时代数据开发实践分享沙龙",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-10-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142828395",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-10-09"
+   },
+   "firstDate": "2024-10-09"
+  },
+  {
+   "id": "2024-10-09-070",
+   "title": "解锁潜能，腾讯轻联助力政企构建API 开放共享平台",
+   "topic": "解锁潜能，腾讯轻联助力政企构建API 开放共享平台",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-10-09",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/142829491",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-10-09"
+   },
+   "firstDate": "2024-10-09"
+  },
+  {
+   "id": "2024-10-16-071",
    "title": "国内首个！腾讯云WeData通过中国信通院大模型驱动的智能数据开发平台专项测试",
    "topic": "国内首个！腾讯云WeData通过中国信通院大模型驱动的智能数据开发平台专项测试",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
@@ -624,7 +2670,7 @@
    "firstDate": "2024-10-16"
   },
   {
-   "id": "2024-10-16-010",
+   "id": "2024-10-16-072",
    "title": "数智技术驱动，打造极致性价比",
    "topic": "数智技术驱动，打造极致性价比",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -660,7 +2706,332 @@
    "prevDate": "2024-10-18"
   },
   {
-   "id": "2024-11-15-011",
+   "id": "2024-10-16-073",
+   "title": "深入腾讯云TBDS: 湖仓架构下存储自动化治理实践",
+   "topic": "深入腾讯云TBDS: 湖仓架构下存储自动化治理实践",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-10-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143153085",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-10-16"
+   },
+   "firstDate": "2024-10-16"
+  },
+  {
+   "id": "2024-10-16-074",
+   "title": "腾讯云BI-数据应用底座引擎的集成方式与能力",
+   "topic": "BI-数据应用底座引擎的集成方式与能力",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "腾讯云BI",
+   "date": "2024-10-16",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143165969",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "腾讯云BI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-10-16"
+   },
+   "firstDate": "2024-10-16"
+  },
+  {
+   "id": "2024-10-23-075",
+   "title": "就在10月底！来和多模态RAG、ChatBI专家面对面交流",
+   "topic": "就在10月底！来和多模态RAG、ChatBI专家面对面交流",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-10-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143199392",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-10-23"
+   },
+   "firstDate": "2024-10-23"
+  },
+  {
+   "id": "2024-10-23-076",
+   "title": "沙利文：腾讯云大数据客户价值全球第一，引领数据管理方案市场",
+   "topic": "沙利文：腾讯云大数据客户价值全球第一，引领数据管理方案市场",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-10-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143203743",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-10-23"
+   },
+   "firstDate": "2024-10-23"
+  },
+  {
+   "id": "2024-10-23-077",
+   "title": "腾讯云TBDS：新一代数据湖仓实践，助力企业数据架构升级",
+   "topic": "TBDS：新一代数据湖仓实践，助力企业数据架构升级",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2024-10-23",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143224760",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2024-10-23"
+   },
+   "firstDate": "2024-10-23"
+  },
+  {
+   "id": "2024-11-08-078",
+   "title": "【国内唯一】Forrester发布全球数据安全厂商全景图，腾讯云凭借数据安全和WeData入选...",
+   "topic": "Forrester发布全球数据安全厂商全景图，腾讯云凭借数据安全和WeData入选...",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-11-08",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143638712",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-11-08"
+   },
+   "firstDate": "2024-11-08"
+  },
+  {
+   "id": "2024-11-08-079",
+   "title": "腾讯云BI：助力企业数据决策的高效工具",
+   "topic": "BI：助力企业数据决策的高效工具",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "腾讯云BI",
+   "date": "2024-11-08",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143638286",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "腾讯云BI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-11-08"
+   },
+   "firstDate": "2024-11-08"
+  },
+  {
+   "id": "2024-11-08-080",
+   "title": "腾讯云数仓 TCHouse:基于 zero ETL，实现事务",
+   "topic": "数仓 TCHouse:基于 zero ETL，实现事务",
+   "summary": "云原生数仓（TCHouse 新成员）",
+   "tags": [
+    "品牌发布",
+    "云原生数仓"
+   ],
+   "productCenter": "base",
+   "product": "TCHouse",
+   "date": "2024-11-08",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143640658",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "TCHouse"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-11-08"
+   },
+   "firstDate": "2024-11-08"
+  },
+  {
+   "id": "2024-11-15-081",
+   "title": "【活动报名】ClickHouse Beijing User Group 第2届 Meetup",
+   "topic": "ClickHouse Beijing User Group 第2届 Meetup",
+   "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）",
+   "tags": [
+    "品牌发布",
+    "OLAP",
+    "ClickHouse兼容",
+    "冷热分层"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-15",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143815462",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-15"
+   },
+   "firstDate": "2024-11-15"
+  },
+  {
+   "id": "2024-11-15-082",
+   "title": "大满贯！原来你是这样的腾讯云大数据",
+   "topic": "大满贯！原来你是这样的腾讯云大数据",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-15",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143817243",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-15"
+   },
+   "firstDate": "2024-11-15"
+  },
+  {
+   "id": "2024-11-15-083",
    "title": "腾讯云数据资产管理能力获IDC认可，WeData七项满分成行业标杆",
    "topic": "数据资产管理能力获IDC认可，WeData七项满分成行业标杆",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
@@ -694,7 +3065,304 @@
    "prevDate": "2024-11-18"
   },
   {
-   "id": "2024-12-06-012",
+   "id": "2024-11-22-084",
+   "title": "腾讯云ChatBI：基于大模型的效果调优方案探索",
+   "topic": "ChatBI：基于大模型的效果调优方案探索",
+   "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
+   "tags": [
+    "品牌发布",
+    "自助BI",
+    "敏捷分析"
+   ],
+   "productCenter": "wedata",
+   "product": "ChatBI",
+   "date": "2024-11-22",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144003539",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ChatBI",
+    "腾讯云BI"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-11-22"
+   },
+   "firstDate": "2024-11-22"
+  },
+  {
+   "id": "2024-11-22-085",
+   "title": "腾讯轻联&企业微信企业效能提升：连接场景全解析",
+   "topic": "轻联&企业微信企业效能提升：连接场景全解析",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-22",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/143991264",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-22"
+   },
+   "firstDate": "2024-11-22"
+  },
+  {
+   "id": "2024-11-29-086",
+   "title": "12月14日，Doris Summit Asia 2024议程正式公开，线下报名现已启动！",
+   "topic": "12月14日，Doris Summit Asia 2024议程正式公开，线下报名现已启动！",
+   "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）",
+   "tags": [
+    "品牌发布",
+    "实时数仓",
+    "Apache Doris",
+    "存算分离"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144156150",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-29"
+   },
+   "firstDate": "2024-11-29"
+  },
+  {
+   "id": "2024-11-29-087",
+   "title": "公仔放送 | 鹅厂大牛带你玩转大数据开发与治理，WeData训练营让你技能满点！...",
+   "topic": "公仔放送 | 鹅厂大牛带你玩转大数据开发与治理，WeData训练营让你技能满点！...",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144153252",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-29"
+   },
+   "firstDate": "2024-11-29"
+  },
+  {
+   "id": "2024-11-29-088",
+   "title": "腾讯云DLC数据脱敏升级，助力企业数据安全分类分级管理",
+   "topic": "DLC数据脱敏升级，助力企业数据安全分类分级管理",
+   "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
+   "tags": [
+    "品牌发布",
+    "实时湖仓",
+    "Iceberg",
+    "Serverless"
+   ],
+   "productCenter": "base",
+   "product": "DLC",
+   "date": "2024-11-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144157232",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "DLC"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-11-29"
+   },
+   "firstDate": "2024-11-29"
+  },
+  {
+   "id": "2024-11-29-089",
+   "title": "腾讯云助力央视总台构建国家级新媒体大数据平台",
+   "topic": "助力央视总台构建国家级新媒体大数据平台",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144153792",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "综合"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-29"
+   },
+   "firstDate": "2024-11-29"
+  },
+  {
+   "id": "2024-11-29-090",
+   "title": "腾讯云大数据亮相2024 TOP100大会，带你揭示新一代大数据平台构建之道！",
+   "topic": "亮相2024 TOP100大会，带你揭示新一代大数据平台构建之道！",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-11-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144149866",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "综合"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-11-29"
+   },
+   "firstDate": "2024-11-29"
+  },
+  {
+   "id": "2024-12-06-091",
+   "title": "国家5G新媒体平台-融媒体大数据共享服务，入选数字中国建设典型案例",
+   "topic": "国家5G新媒体平台-融媒体大数据共享服务，入选数字中国建设典型案例",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-06",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144303814",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-06"
+   },
+   "firstDate": "2024-12-06"
+  },
+  {
+   "id": "2024-12-06-092",
+   "title": "央视拿的这个奖，含鹅量十足！",
+   "topic": "央视拿的这个奖，含鹅量十足！",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-06",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144304054",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-06"
+   },
+   "firstDate": "2024-12-06"
+  },
+  {
+   "id": "2024-12-06-093",
    "title": "腾讯云流式湖仓统一存储实践",
    "topic": "流式湖仓统一存储实践",
    "summary": "企业级实时大数据分析平台（Apache Flink，亚秒延时）",
@@ -728,7 +3396,299 @@
    "prevDate": "2024-12-09"
   },
   {
-   "id": "2025-01-03-013",
+   "id": "2024-12-06-094",
+   "title": "长城人寿携手腾讯云：搭建新一代数据中台，构筑「数智长城」",
+   "topic": "长城人寿携手腾讯云：搭建新一代数据中台，构筑「数智长城」",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-06",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144303564",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "综合"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-06"
+   },
+   "firstDate": "2024-12-06"
+  },
+  {
+   "id": "2024-12-13-095",
+   "title": "中金财富基于腾讯云WeData的数据开发平台成功入选IDC DataOps最佳实践",
+   "topic": "中金财富基于腾讯云WeData的数据开发平台成功入选IDC DataOps最佳实践",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2024-12-13",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144463343",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-12-13"
+   },
+   "firstDate": "2024-12-13"
+  },
+  {
+   "id": "2024-12-13-096",
+   "title": "大模型时代案例启示录｜面向未来的组织演进与创新管理",
+   "topic": "大模型时代案例启示录｜面向未来的组织演进与创新管理",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-13",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144463146",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-13"
+   },
+   "firstDate": "2024-12-13"
+  },
+  {
+   "id": "2024-12-13-097",
+   "title": "腾讯云发布数据智能平台TCHouse-X，面向大模型等应用提供一站式数据处理能力...",
+   "topic": "发布数据智能平台TCHouse-X，面向大模型等应用提供一站式数据处理能力...",
+   "summary": "云原生数仓（TCHouse 新成员）",
+   "tags": [
+    "品牌发布",
+    "云原生数仓"
+   ],
+   "productCenter": "base",
+   "product": "TCHouse-X",
+   "date": "2024-12-13",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144462844",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TCHouse-X"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-12-13"
+   },
+   "firstDate": "2024-12-13"
+  },
+  {
+   "id": "2024-12-19-098",
+   "title": "Apache Amoro Meetup No.2：助力湖仓一体生产实践",
+   "topic": "Apache Amoro Meetup No.2：助力湖仓一体生产实践",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144598915",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-19"
+   },
+   "firstDate": "2024-12-19"
+  },
+  {
+   "id": "2024-12-19-099",
+   "title": "代号X，目标一站式",
+   "topic": "代号X，目标一站式",
+   "summary": "云原生数仓（TCHouse 新成员）",
+   "tags": [
+    "品牌发布",
+    "云原生数仓"
+   ],
+   "productCenter": "base",
+   "product": "TCHouse-X",
+   "date": "2024-12-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144598260",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TCHouse-X"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-12-19"
+   },
+   "firstDate": "2024-12-19"
+  },
+  {
+   "id": "2024-12-19-100",
+   "title": "腾讯云 ES：一站式 RAG 方案，开启智能搜索新时代",
+   "topic": "ES：一站式 RAG 方案，开启智能搜索新时代",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2024-12-19",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144599319",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2024-12-19"
+   },
+   "firstDate": "2024-12-19"
+  },
+  {
+   "id": "2024-12-27-101",
+   "title": "直面海量数据集成挑战，驱动企业智能决策",
+   "topic": "直面海量数据集成挑战，驱动企业智能决策",
+   "summary": "万亿级全场景异构数据源集成平台（Apache InLong）",
+   "tags": [
+    "品牌发布",
+    "数据集成",
+    "InLong"
+   ],
+   "productCenter": "wedata",
+   "product": "DataInLong",
+   "date": "2024-12-27",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144780716",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "products": [
+    "DataInLong"
+   ],
+   "needsReview": true,
+   "reviewReason": "正文未获取且标题无产品名（多为视频/访谈/新闻稿/客户案例），当前归属沿用原分类，未经段落描述核验",
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2024-12-27"
+   },
+   "firstDate": "2024-12-27"
+  },
+  {
+   "id": "2024-12-27-102",
+   "title": "重塑数据价值，赋能企业创新",
+   "topic": "重塑数据价值，赋能企业创新",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2024-12-27",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/144780698",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2024-12-27"
+   },
+   "firstDate": "2024-12-27"
+  },
+  {
+   "id": "2025-01-03-103",
    "title": "【新闻稿】太平人寿携手腾讯云落地保险业湖仓一体架构，入选信通院大数据“星河”典型案例",
    "topic": "太平人寿携手腾讯云落地保险业湖仓一体架构，入选信通院大数据“星河”典型案例",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云、腾讯云大数据，社区、媒体",
@@ -759,10 +3719,13 @@
     "community": "2025-01-03",
     "weixin": "2025-01-03"
    },
-   "firstDate": "2025-01-03"
+   "firstDate": "2025-01-03",
+   "altTitles": [
+    "太平人寿与腾讯云大数据实践获信通院“星河”典型案例：湖仓一体、全栈融合创新..."
+   ]
   },
   {
-   "id": "2025-01-03-014",
+   "id": "2025-01-03-104",
    "title": "腾讯云大数据智能管家：AI驱动管理效能飞升",
    "topic": "智能管家：AI驱动管理效能飞升",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）　渠道：腾讯云大数据，社区",
@@ -796,7 +3759,7 @@
    "firstDate": "2025-01-03"
   },
   {
-   "id": "2025-01-10-015",
+   "id": "2025-01-10-105",
    "title": "Apache Iceberg Meetup 2025深圳站活动预告",
    "topic": "Apache Iceberg Meetup 2025深圳站活动预告",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）　渠道：腾讯云大数据，iceberg社区、",
@@ -830,7 +3793,7 @@
    "firstDate": "2025-01-10"
   },
   {
-   "id": "2025-01-10-016",
+   "id": "2025-01-10-106",
    "title": "TBDS Metaservice 引领新时代的元数据管理创新",
    "topic": "TBDS Metaservice 引领新时代的元数据管理创新",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据，社区",
@@ -858,12 +3821,13 @@
     "tbds"
    ],
    "dates": {
-    "community": "2025-01-10"
+    "community": "2025-01-10",
+    "weixin": "2025-01-10"
    },
    "firstDate": "2025-01-10"
   },
   {
-   "id": "2025-01-10-017",
+   "id": "2025-01-10-107",
    "title": "转载：韩锋频道 破局数据复杂架构，从TCHouse-X 发布谈起",
    "topic": "转载：韩锋频道 破局数据复杂架构，从TCHouse-X 发布谈起",
    "summary": "云原生数仓（TCHouse 新成员）　渠道：腾讯云大数据",
@@ -889,13 +3853,12 @@
     "base"
    ],
    "dates": {
-    "community": "2025-01-10",
-    "weixin": "2025-01-10"
+    "community": "2025-01-10"
    },
    "firstDate": "2025-01-10"
   },
   {
-   "id": "2025-01-23-018",
+   "id": "2025-01-23-108",
    "title": "60秒带你了解TCHouse-X",
    "topic": "60秒带你了解TCHouse-X",
    "summary": "云原生数仓（TCHouse 新成员）　渠道：腾讯云大数据",
@@ -926,7 +3889,7 @@
    "firstDate": "2025-01-23"
   },
   {
-   "id": "2025-01-23-019",
+   "id": "2025-01-23-109",
    "title": "云厂商开源全球贡献第一！腾讯云数据仓库TCHouse-D亮相 Apache Doris 社区年度峰会，荣获社区卓越贡献奖",
    "topic": "云厂商开源全球贡献第一！腾讯云数据仓库TCHouse-D亮相 Apache Doris 社区年度峰会，荣获社区卓越贡献奖",
    "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）　渠道：腾讯云大数据，社区",
@@ -959,7 +3922,7 @@
    "firstDate": "2025-01-23"
   },
   {
-   "id": "2025-01-23-020",
+   "id": "2025-01-23-110",
    "title": "基于腾讯云ES混合搜索与DeepSeek，十分钟构建RAG 应用",
    "topic": "基于腾讯云ES混合搜索与DeepSeek，十分钟构建RAG 应用",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云大数据，社区",
@@ -992,7 +3955,7 @@
    "firstDate": "2025-01-23"
   },
   {
-   "id": "2025-01-25-021",
+   "id": "2025-01-25-111",
    "title": "为矿业数据治理提供系统参考，腾讯云联合云鼎科技发布《矿业数据治理白皮书》",
    "topic": "为矿业数据治理提供系统参考，腾讯云联合云鼎科技发布《矿业数据治理白皮书》",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -1020,13 +3983,12 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-01-25",
-    "weixin": "2024-04-23"
+    "community": "2025-01-25"
    },
    "firstDate": "2025-01-25"
   },
   {
-   "id": "2025-01-25-022",
+   "id": "2025-01-25-112",
    "title": "免费领取！专属红包封面来啦！",
    "topic": "免费领取！专属红包封面来啦！",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -1060,7 +4022,7 @@
    "firstDate": "2025-01-25"
   },
   {
-   "id": "2025-01-25-023",
+   "id": "2025-01-25-113",
    "title": "重磅发布｜腾讯云大数据2024年度成绩单来了！",
    "topic": "重磅发布｜腾讯云大数据2024年度成绩单来了！",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -1088,12 +4050,13 @@
     "zonghe"
    ],
    "dates": {
-    "community": "2025-01-25"
+    "community": "2025-01-25",
+    "weixin": "2024-04-23"
    },
    "firstDate": "2025-01-25"
   },
   {
-   "id": "2025-01-26-024",
+   "id": "2025-01-26-114",
    "title": "腾讯云大数据祝大家过个团圆年！",
    "topic": "祝大家过个团圆年！",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -1126,7 +4089,7 @@
    "firstDate": "2025-01-26"
   },
   {
-   "id": "2025-02-01-025",
+   "id": "2025-02-01-115",
    "title": "deepseek+ 传播：es rag应用",
    "topic": "deepseek+ 传播：es rag应用",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云、自媒体",
@@ -1159,7 +4122,7 @@
    "firstDate": "2025-02-01"
   },
   {
-   "id": "2025-02-15-026",
+   "id": "2025-02-15-116",
    "title": "哪吒2破百亿，大数据助力精准预测（热点视频）",
    "topic": "哪吒2破百亿，大数据助力精准预测（热点视频）",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据视频号",
@@ -1192,7 +4155,7 @@
    "firstDate": "2025-02-15"
   },
   {
-   "id": "2025-02-15-027",
+   "id": "2025-02-15-117",
    "title": "基于腾讯云ES混合搜索与TI-ONE部署DeepSeek，快速构建RAG 应用",
    "topic": "基于腾讯云ES混合搜索与TI-ONE部署DeepSeek，快速构建RAG 应用",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云大数据",
@@ -1220,13 +4183,12 @@
     "base"
    ],
    "dates": {
-    "community": "2025-02-15",
-    "weixin": "2024-05-31"
+    "community": "2025-02-15"
    },
    "firstDate": "2025-02-15"
   },
   {
-   "id": "2025-02-15-028",
+   "id": "2025-02-15-118",
    "title": "腾讯云ChatBI通过中国信通院大模型驱动的智能数据分析工具专项测试",
    "topic": "ChatBI通过中国信通院大模型驱动的智能数据分析工具专项测试",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -1254,12 +4216,13 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-02-15"
+    "community": "2025-02-15",
+    "weixin": "2024-05-31"
    },
    "firstDate": "2025-02-15"
   },
   {
-   "id": "2025-02-17-029",
+   "id": "2025-02-17-119",
    "title": "腾讯云ChatBI完成DeepSeek-R1接入，更会思考的智能分析师",
    "topic": "ChatBI完成DeepSeek-R1接入，更会思考的智能分析师",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：腾讯云大数据",
@@ -1293,7 +4256,73 @@
    "firstDate": "2025-02-17"
   },
   {
-   "id": "2025-02-24-030",
+   "id": "2025-02-21-120",
+   "title": "WeData AI助手：对接 Deepseek 满血版，构建「Data+AI」智能开发范式",
+   "topic": "WeData AI助手：对接 Deepseek 满血版，构建「Data+AI」智能开发范式",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2025-02-21",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/145789078",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2025-02-21"
+   },
+   "firstDate": "2025-02-21"
+  },
+  {
+   "id": "2025-02-21-121",
+   "title": "节省 90% 存储！源码级揭秘腾讯云 ES 向量搜索的优化之道",
+   "topic": "节省 90% 存储！源码级揭秘腾讯云 ES 向量搜索的优化之道",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2025-02-21",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/145789314",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2025-02-21"
+   },
+   "firstDate": "2025-02-21"
+  },
+  {
+   "id": "2025-02-24-122",
    "title": "deepseek+ 传播：chatbi",
    "topic": "deepseek+ 传播：chatbi",
    "summary": "基于大模型的对话式数据分析助手（NL2SQL）　渠道：腾讯云、腾讯云大数据",
@@ -1327,7 +4356,40 @@
    "firstDate": "2025-02-24"
   },
   {
-   "id": "2025-03-03-031",
+   "id": "2025-02-28-123",
+   "title": "腾讯云 X DeepSeek：四款新品接入，玩转「AI数智人」、「智能客服」、「商业分析」、「合同签署」...",
+   "topic": "X DeepSeek：四款新品接入，玩转「AI数智人」、「智能客服」、「商业分析」、「合同签署」...",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-02-28",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/145942186",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-02-28"
+   },
+   "firstDate": "2025-02-28"
+  },
+  {
+   "id": "2025-03-03-124",
    "title": "deepseek+ 传播：chatbi 视频",
    "topic": "deepseek+ 传播：chatbi 视频",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：鹅厂技术派、腾讯云大数据",
@@ -1360,7 +4422,7 @@
    "firstDate": "2025-03-03"
   },
   {
-   "id": "2025-03-07-032",
+   "id": "2025-03-07-125",
    "title": "100%通过！腾讯云TBDS获金融信创实验室适配认证",
    "topic": "100%通过！腾讯云TBDS获金融信创实验室适配认证",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据，社区",
@@ -1391,10 +4453,13 @@
     "community": "2025-03-07",
     "weixin": "2025-03-07"
    },
-   "firstDate": "2025-03-07"
+   "firstDate": "2025-03-07",
+   "altTitles": [
+    "腾讯云TBDS获金融信创实验室全项适配认证 打造国产化大数据平台标杆"
+   ]
   },
   {
-   "id": "2025-03-07-033",
+   "id": "2025-03-07-126",
    "title": "国内首场 Iceberg Meetup！腾讯云推出TC-Iceberg开放智能数据湖方案",
    "topic": "国内首场 Iceberg Meetup！腾讯云推出TC-Iceberg开放智能数据湖方案",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）　渠道：腾讯云大数据，社区",
@@ -1428,7 +4493,7 @@
    "firstDate": "2025-03-07"
   },
   {
-   "id": "2025-03-07-034",
+   "id": "2025-03-07-127",
    "title": "腾讯云BI+DeepSeek：让数据呈现公益项目全貌，AI助你深挖潜力",
    "topic": "BI+DeepSeek：让数据呈现公益项目全貌，AI助你深挖潜力",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：腾讯云大数据",
@@ -1462,7 +4527,7 @@
    "firstDate": "2025-03-07"
   },
   {
-   "id": "2025-03-14-035",
+   "id": "2025-03-14-128",
    "title": "TCHouse-P 结合 DeepSeek的二次进化，解锁非结构化数据的智能时代",
    "topic": "TCHouse-P 结合 DeepSeek的二次进化，解锁非结构化数据的智能时代",
    "summary": "自研云原生分布式分析型数仓（PostgreSQL，行列混合存储）　渠道：腾讯云大数据",
@@ -1495,7 +4560,7 @@
    "firstDate": "2025-03-14"
   },
   {
-   "id": "2025-03-14-036",
+   "id": "2025-03-14-129",
    "title": "太平人寿案例视频",
    "topic": "太平人寿案例视频",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，腾讯云的朋友圈",
@@ -1528,7 +4593,7 @@
    "firstDate": "2025-03-14"
   },
   {
-   "id": "2025-03-14-037",
+   "id": "2025-03-14-130",
    "title": "腾讯云WeData：解锁灵活高效的调度配置能力，轻松应对复杂业务场景",
    "topic": "WeData：解锁灵活高效的调度配置能力，轻松应对复杂业务场景",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -1561,7 +4626,7 @@
    "firstDate": "2025-03-14"
   },
   {
-   "id": "2025-03-21-038",
+   "id": "2025-03-21-131",
    "title": "AI+BI，真爱梦想从业务数据里挖出效率与新机",
    "topic": "AI+BI，真爱梦想从业务数据里挖出效率与新机",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：腾讯云大数据",
@@ -1588,13 +4653,12 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-03-21",
-    "weixin": "2025-03-21"
+    "community": "2025-03-21"
    },
    "firstDate": "2025-03-21"
   },
   {
-   "id": "2025-03-21-039",
+   "id": "2025-03-21-132",
    "title": "三维可视化的「黄金搭档」！腾讯云RayData让数据资产“活”起来（内含福利）",
    "topic": "三维可视化的「黄金搭档」！腾讯云RayData让数据资产“活”起来（内含福利）",
    "summary": "3D 数据可视化产品（三维数据资产呈现）　渠道：腾讯云大数据 /视频号",
@@ -1625,7 +4689,7 @@
    "firstDate": "2025-03-21"
   },
   {
-   "id": "2025-03-21-040",
+   "id": "2025-03-21-133",
    "title": "腾讯云ChatBI上线数据解读及波动归因，带来更智能化的数据分析体验",
    "topic": "ChatBI上线数据解读及波动归因，带来更智能化的数据分析体验",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：腾讯云大数据",
@@ -1658,7 +4722,7 @@
    "firstDate": "2025-03-21"
   },
   {
-   "id": "2025-03-21-041",
+   "id": "2025-03-21-134",
    "title": "腾讯云EMR：Serverless HBase正式发布",
    "topic": "EMR：Serverless HBase正式发布",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）　渠道：腾讯云大数据",
@@ -1686,12 +4750,79 @@
     "base"
    ],
    "dates": {
-    "community": "2025-03-21"
+    "community": "2025-03-21",
+    "weixin": "2025-03-21"
    },
    "firstDate": "2025-03-21"
   },
   {
-   "id": "2025-04-01-042",
+   "id": "2025-03-27-135",
+   "title": "谁是 AI 搜索先锋？ 腾讯云 X Elastic 先锋者招募令正式启动！",
+   "topic": "谁是 AI 搜索先锋？ 腾讯云 X Elastic 先锋者招募令正式启动！",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-03-27",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/146582275",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-03-27"
+   },
+   "firstDate": "2025-03-27"
+  },
+  {
+   "id": "2025-03-27-136",
+   "title": "锁定这场直播！ 腾讯云大数据带你一起探索数据湖的智能化演进之路",
+   "topic": "锁定这场直播！ 腾讯云大数据带你一起探索数据湖的智能化演进之路",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-03-27",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/146582208",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-03-27"
+   },
+   "firstDate": "2025-03-27"
+  },
+  {
+   "id": "2025-04-01-137",
    "title": "先锋集结 | Elastic Pioneer 先锋者计划启动，快来加入！",
    "topic": "先锋集结 | Elastic Pioneer 先锋者计划启动，快来加入！",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，Elastic",
@@ -1724,7 +4855,7 @@
    "firstDate": "2025-04-01"
   },
   {
-   "id": "2025-04-11-043",
+   "id": "2025-04-11-138",
    "title": "EMR支持RSS服务",
    "topic": "EMR支持RSS服务",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）　渠道：腾讯云大数据",
@@ -1757,10 +4888,13 @@
     "community": "2025-04-11",
     "weixin": "2026-01-22"
    },
-   "firstDate": "2025-04-11"
+   "firstDate": "2025-04-11",
+   "altTitles": [
+    "腾讯云大数据 X Uniffle：重新定义Data+AI效能"
+   ]
   },
   {
-   "id": "2025-04-18-044",
+   "id": "2025-04-18-139",
    "title": "亮相QCon：腾讯云大数据智能管家TCInsight解锁智能化运维新图景",
    "topic": "亮相QCon：腾讯云大数据智能管家TCInsight解锁智能化运维新图景",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）　渠道：腾讯云大数据",
@@ -1788,13 +4922,12 @@
     "base"
    ],
    "dates": {
-    "community": "2025-04-18",
-    "weixin": "2025-02-14"
+    "community": "2025-04-18"
    },
    "firstDate": "2025-04-18"
   },
   {
-   "id": "2025-04-18-045",
+   "id": "2025-04-18-140",
    "title": "信通院大模型赋能数据分析实践沙龙回顾",
    "topic": "信通院大模型赋能数据分析实践沙龙回顾",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据，信通院",
@@ -1822,12 +4955,13 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-04-18"
+    "community": "2025-04-18",
+    "weixin": "2025-02-14"
    },
    "firstDate": "2025-04-18"
   },
   {
-   "id": "2025-04-18-046",
+   "id": "2025-04-18-141",
    "title": "火花思维客户文章转发",
    "topic": "火花思维客户文章转发",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -1857,10 +4991,13 @@
    "dates": {
     "community": "2025-04-18"
    },
-   "firstDate": "2025-04-18"
+   "firstDate": "2025-04-18",
+   "altTitles": [
+    "火花思维大数据Serverless实践总结"
+   ]
   },
   {
-   "id": "2025-04-25-047",
+   "id": "2025-04-25-142",
    "title": "ima（es）案例获评信通院DeepSeek+软件创新应用年度精选案例腾讯云获信通院“开源大模型+软件创新应用”精选案例奖 ：ES开源贡献全球第一，分钟级构建RAG应用",
    "topic": "ima（es）案例获评信通院DeepSeek+软件创新应用年度精选案例腾讯云获信通院“开源大模型+软件创新应用”精选案例奖 ：ES开源贡献全球第一，分钟级构建RAG应用",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云大数据、媒体、腾讯云",
@@ -1890,10 +5027,13 @@
    "dates": {
     "community": "2025-04-25"
    },
-   "firstDate": "2025-04-25"
+   "firstDate": "2025-04-25",
+   "altTitles": [
+    "腾讯云ES一站式RAG方案获信通院“开源大模型+软件创新应用”精选案例奖"
+   ]
   },
   {
-   "id": "2025-04-25-048",
+   "id": "2025-04-25-143",
    "title": "医疗信创白皮书，国产化大数据平台",
    "topic": "医疗信创白皮书，国产化大数据平台",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -1923,10 +5063,46 @@
    "dates": {
     "community": "2025-04-25"
    },
+   "firstDate": "2025-04-25",
+   "altTitles": [
+    "腾讯云大数据平台融合创新实践获信通院报告认可，助力医院释放数据潜能"
+   ]
+  },
+  {
+   "id": "2025-04-25-144",
+   "title": "腾讯云大数据：融合Data与AI，加速企业数智化转型与价值释放",
+   "topic": "融合Data与AI，加速企业数智化转型与价值释放",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-04-25",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/147524949",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-04-25"
+   },
    "firstDate": "2025-04-25"
   },
   {
-   "id": "2025-04-30-049",
+   "id": "2025-04-30-145",
    "title": "腾讯云WeData：解耦式数据质量监控架构的创新与实践",
    "topic": "WeData：解耦式数据质量监控架构的创新与实践",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -1959,7 +5135,7 @@
    "firstDate": "2025-04-30"
   },
   {
-   "id": "2025-04-30-050",
+   "id": "2025-04-30-146",
    "title": "腾讯云流湖引擎Setats正式发布！",
    "topic": "流湖引擎Setats正式发布！",
    "summary": "流批增量一体的流湖引擎（WeData 核心组件，秒级可见）　渠道：腾讯云大数据，媒体、腾讯云",
@@ -1991,7 +5167,7 @@
    "firstDate": "2025-04-30"
   },
   {
-   "id": "2025-05-17-051",
+   "id": "2025-05-17-147",
    "title": "数据湖迈向 Data+AI 一体化平台的演进之路",
    "topic": "数据湖迈向 Data+AI 一体化平台的演进之路",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，datafun",
@@ -2024,7 +5200,7 @@
    "firstDate": "2025-05-17"
   },
   {
-   "id": "2025-05-17-052",
+   "id": "2025-05-17-148",
    "title": "智能搜索开发",
    "topic": "智能搜索开发",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -2054,10 +5230,13 @@
    "dates": {
     "community": "2025-05-17"
    },
-   "firstDate": "2025-05-17"
+   "firstDate": "2025-05-17",
+   "altTitles": [
+    "腾讯云ES再进化，新特性「智能搜索开发」助力LLM应用落地"
+   ]
   },
   {
-   "id": "2025-05-17-053",
+   "id": "2025-05-17-149",
    "title": "重磅！腾讯智能工作台ima，获信通院AI大模型应用精选案例奖",
    "topic": "重磅！腾讯智能工作台ima，获信通院AI大模型应用精选案例奖",
    "summary": "基于大模型的对话式数据分析助手（NL2SQL）　渠道：腾讯云大数据",
@@ -2089,7 +5268,7 @@
    "firstDate": "2025-05-17"
   },
   {
-   "id": "2025-05-22-054",
+   "id": "2025-05-22-150",
    "title": "数智工匠访谈 先导视频 1",
    "topic": "数智工匠访谈 先导视频 1",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据，云大说",
@@ -2122,7 +5301,7 @@
    "firstDate": "2025-05-22"
   },
   {
-   "id": "2025-05-23-055",
+   "id": "2025-05-23-151",
    "title": "【专家说】游欣：国产大数据平台建设实践",
    "topic": "游欣：国产大数据平台建设实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：金融云，大数据",
@@ -2150,13 +5329,12 @@
     "tbds"
    ],
    "dates": {
-    "community": "2025-05-23",
-    "weixin": "2025-05-23"
+    "community": "2025-05-23"
    },
    "firstDate": "2025-05-23"
   },
   {
-   "id": "2025-05-23-056",
+   "id": "2025-05-23-152",
    "title": "数智工匠访谈 先导视频 2",
    "topic": "数智工匠访谈 先导视频 2",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据，云大说",
@@ -2189,7 +5367,7 @@
    "firstDate": "2025-05-23"
   },
   {
-   "id": "2025-05-23-057",
+   "id": "2025-05-23-153",
    "title": "腾讯云与南网数研院达成业务合作，推动打造能源产业新生态",
    "topic": "与南网数研院达成业务合作，推动打造能源产业新生态",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：能源，大数据",
@@ -2222,7 +5400,7 @@
    "firstDate": "2025-05-23"
   },
   {
-   "id": "2025-05-23-058",
+   "id": "2025-05-23-154",
    "title": "腾讯五大协同办公产品AI升级：从单点提效迈向全流程智能\n（BI）",
    "topic": "五大协同办公产品AI升级：从单点提效迈向全流程智能\n（BI）",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：大数据，媒体",
@@ -2250,12 +5428,13 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-05-23"
+    "community": "2025-05-23",
+    "weixin": "2025-05-23"
    },
    "firstDate": "2025-05-23"
   },
   {
-   "id": "2025-05-24-059",
+   "id": "2025-05-24-155",
    "title": "数智工匠访谈 先导视频 3",
    "topic": "数智工匠访谈 先导视频 3",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据，云大说",
@@ -2288,7 +5467,7 @@
    "firstDate": "2025-05-24"
   },
   {
-   "id": "2025-05-28-060",
+   "id": "2025-05-28-156",
    "title": "云顾问 × ES：助力“顶流客户”平稳度过618",
    "topic": "云顾问 × ES：助力“顶流客户”平稳度过618",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -2323,7 +5502,7 @@
    "firstDate": "2025-05-28"
   },
   {
-   "id": "2025-05-28-061",
+   "id": "2025-05-28-157",
    "title": "数智工匠访谈 正片及文字稿",
    "topic": "数智工匠访谈 正片及文字稿",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据，云大说",
@@ -2353,10 +5532,48 @@
    "dates": {
     "community": "2025-05-28"
    },
-   "firstDate": "2025-05-28"
+   "firstDate": "2025-05-28",
+   "altTitles": [
+    "腾讯云程彬：AI驱动数据进化，构建轻快易用的智能大数据平台（内附完整访谈视频）"
+   ]
   },
   {
-   "id": "2025-06-01-062",
+   "id": "2025-05-30-158",
+   "title": "中金财富获评DataOps突出应用成果，腾讯云WeData助力数据交付提效50%",
+   "topic": "中金财富获评DataOps突出应用成果，腾讯云WeData助力数据交付提效50%",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2025-05-30",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/148404802",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData",
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata",
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2025-05-30"
+   },
+   "firstDate": "2025-05-30"
+  },
+  {
+   "id": "2025-06-01-159",
    "title": "【新闻稿】敦煌研究院和腾讯联合推出“数字藏经洞”资源库网站",
    "topic": "敦煌研究院和腾讯联合推出“数字藏经洞”资源库网站",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：大数据，媒体",
@@ -2389,7 +5606,7 @@
    "firstDate": "2025-06-01"
   },
   {
-   "id": "2025-06-01-063",
+   "id": "2025-06-01-160",
    "title": "为什么我说我掌握了世间的奥义",
    "topic": "为什么我说我掌握了世间的奥义",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：鹅厂黑板报",
@@ -2422,7 +5639,7 @@
    "firstDate": "2025-06-01"
   },
   {
-   "id": "2025-06-01-064",
+   "id": "2025-06-01-161",
    "title": "腾讯AI技术助力敦煌「数字藏经洞」全球上线",
    "topic": "AI技术助力敦煌「数字藏经洞」全球上线",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、腾讯大数据，媒体",
@@ -2455,7 +5672,7 @@
    "firstDate": "2025-06-01"
   },
   {
-   "id": "2025-06-06-065",
+   "id": "2025-06-06-162",
    "title": "【专家说】杜俭峰：下一代银行数据体系演进",
    "topic": "杜俭峰：下一代银行数据体系演进",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，金融云",
@@ -2489,7 +5706,7 @@
    "firstDate": "2025-06-06"
   },
   {
-   "id": "2025-06-16-066",
+   "id": "2025-06-16-163",
    "title": "腾讯×广发证券：下一个七年更加「AI」",
    "topic": "×广发证券：下一个七年更加「AI」",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、腾讯大数据",
@@ -2522,7 +5739,7 @@
    "firstDate": "2025-06-16"
   },
   {
-   "id": "2025-06-16-067",
+   "id": "2025-06-16-164",
    "title": "腾讯云对话CIO 中国五环用TCHouse、TBDS构建企业级数据中台。【视频】",
    "topic": "对话CIO 中国五环用TCHouse、TBDS构建企业级数据中台。【视频】",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云、腾讯大数据视频号",
@@ -2555,7 +5772,7 @@
    "firstDate": "2025-06-16"
   },
   {
-   "id": "2025-06-18-068",
+   "id": "2025-06-18-165",
    "title": "【新闻稿】腾讯云大数据助力火花思维：数据处理提效，跻身全球教育科技顶尖",
    "topic": "助力火花思维：数据处理提效，跻身全球教育科技顶尖",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯教育，媒体",
@@ -2589,7 +5806,7 @@
    "firstDate": "2025-06-18"
   },
   {
-   "id": "2025-06-18-069",
+   "id": "2025-06-18-166",
    "title": "平均性能提升70%，盖雅工场基于腾讯云数据仓库 TCHouse-D 构建实时报表平台",
    "topic": "平均性能提升70%，盖雅工场基于腾讯云数据仓库 TCHouse-D 构建实时报表平台",
    "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）　渠道：腾讯云大数据",
@@ -2623,7 +5840,7 @@
    "firstDate": "2025-06-18"
   },
   {
-   "id": "2025-06-18-070",
+   "id": "2025-06-18-167",
    "title": "腾讯云大数据TCIceberg亮相Iceberg全球技术峰会",
    "topic": "TCIceberg亮相Iceberg全球技术峰会",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -2656,7 +5873,40 @@
    "firstDate": "2025-06-18"
   },
   {
-   "id": "2025-06-20-071",
+   "id": "2025-06-20-168",
+   "title": "大模型驱动数据分析范式重构，腾讯云Data+AI实践亮相2025数据智能大会",
+   "topic": "大模型驱动数据分析范式重构，腾讯云Data+AI实践亮相2025数据智能大会",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-06-20",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/148803473",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-06-20"
+   },
+   "firstDate": "2025-06-20"
+  },
+  {
+   "id": "2025-06-20-169",
    "title": "腾讯云ChatBI：数据解读重磅升级，深度挖掘数据价值",
    "topic": "ChatBI：数据解读重磅升级，深度挖掘数据价值",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
@@ -2682,13 +5932,12 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-06-20",
-    "weixin": "2025-10-17"
+    "community": "2025-06-20"
    },
    "firstDate": "2025-06-20"
   },
   {
-   "id": "2025-06-20-072",
+   "id": "2025-06-20-170",
    "title": "降本30%，提速2小时！腾讯云助力火花思维大数据引擎”换挡“升级",
    "topic": "降本30%，提速2小时！腾讯云助力火花思维大数据引擎”换挡“升级",
    "summary": "自研高性能向量化查询引擎（Spark 无感加速，TPCDS 2.7x）　渠道：腾讯云大数据",
@@ -2717,12 +5966,13 @@
     "base"
    ],
    "dates": {
-    "community": "2025-06-20"
+    "community": "2025-06-20",
+    "weixin": "2025-10-17"
    },
    "firstDate": "2025-06-20"
   },
   {
-   "id": "2025-06-27-073",
+   "id": "2025-06-27-171",
    "title": "RayData全新推出“行业解决方案模板”，助您快捷制作3D数据可视化作品",
    "topic": "RayData全新推出“行业解决方案模板”，助您快捷制作3D数据可视化作品",
    "summary": "3D 数据可视化产品（三维数据资产呈现）　渠道：腾讯云大数据",
@@ -2753,7 +6003,7 @@
    "firstDate": "2025-06-27"
   },
   {
-   "id": "2025-06-27-074",
+   "id": "2025-06-27-172",
    "title": "【新闻稿】腾讯云联合 Gartner 发布《Data+AI下一代数智平台建设指南》",
    "topic": "联合 Gartner 发布《Data+AI下一代数智平台建设指南》",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，媒体",
@@ -2786,7 +6036,7 @@
    "firstDate": "2025-06-27"
   },
   {
-   "id": "2025-06-27-075",
+   "id": "2025-06-27-173",
    "title": "腾讯云BI：全新上线“简报”功能，数据可视化能力大跃升！",
    "topic": "BI：全新上线“简报”功能，数据可视化能力大跃升！",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
@@ -2818,7 +6068,7 @@
    "firstDate": "2025-06-27"
   },
   {
-   "id": "2025-07-04-076",
+   "id": "2025-07-04-174",
    "title": "专家说】张帆：AI 时代下的金融大数据构建——深度解析 Data+AI 金融行业探索路径",
    "topic": "专家说】张帆：AI 时代下的金融大数据构建——深度解析 Data+AI 金融行业探索路径",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据，金融",
@@ -2851,7 +6101,7 @@
    "firstDate": "2025-07-04"
   },
   {
-   "id": "2025-07-04-077",
+   "id": "2025-07-04-175",
    "title": "腾讯云TCDataAgent：跻身国际Bird榜单前三，研究成果入选VLDB",
    "topic": "TCDataAgent：跻身国际Bird榜单前三，研究成果入选VLDB",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）　渠道：腾讯云大数据，媒体",
@@ -2882,7 +6132,7 @@
    "firstDate": "2025-07-04"
   },
   {
-   "id": "2025-07-04-078",
+   "id": "2025-07-04-176",
    "title": "腾讯云TCHouse-P通过中国信通院分布式分析型数据库四项测试",
    "topic": "TCHouse-P通过中国信通院分布式分析型数据库四项测试",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -2919,7 +6169,7 @@
    "firstDate": "2025-07-04"
   },
   {
-   "id": "2025-07-04-079",
+   "id": "2025-07-04-177",
    "title": "腾讯云与Gartner联合发布“Data+AI”白皮书，各行业领军企业分享最佳实践（AICon X 腾讯云 会后文章）",
    "topic": "与Gartner联合发布“Data+AI”白皮书，各行业领军企业分享最佳实践（AICon X 腾讯云 会后文章）",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -2952,7 +6202,7 @@
    "firstDate": "2025-07-04"
   },
   {
-   "id": "2025-07-04-080",
+   "id": "2025-07-04-178",
    "title": "腾讯云数据分析智能体：全球第三，国内第一！",
    "topic": "数据分析智能体：全球第三，国内第一！",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）　渠道：腾讯云",
@@ -2984,7 +6234,40 @@
    "firstDate": "2025-07-04"
   },
   {
-   "id": "2025-07-11-081",
+   "id": "2025-07-11-179",
+   "title": "直播预约 | 2025腾讯云金融数智峰会崭新亮相",
+   "topic": "直播预约 | 2025腾讯云金融数智峰会崭新亮相",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-07-11",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/149287008",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-07-11"
+   },
+   "firstDate": "2025-07-11"
+  },
+  {
+   "id": "2025-07-11-180",
    "title": "腾讯云程彬：构建下一代数智平台，加速Data+AI融合落地",
    "topic": "程彬：构建下一代数智平台，加速Data+AI融合落地",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，媒体",
@@ -3017,7 +6300,7 @@
    "firstDate": "2025-07-11"
   },
   {
-   "id": "2025-07-18-082",
+   "id": "2025-07-18-181",
    "title": "AI大模型结合专家经验，开启大数据系统智能调优分析新标杆",
    "topic": "AI大模型结合专家经验，开启大数据系统智能调优分析新标杆",
    "summary": "AI 驱动大数据自治运维（调优/运维/预测三 Agent）　渠道：腾讯云大数据",
@@ -3044,13 +6327,12 @@
     "base"
    ],
    "dates": {
-    "community": "2025-07-18",
-    "weixin": "2024-05-31"
+    "community": "2025-07-18"
    },
    "firstDate": "2025-07-18"
   },
   {
-   "id": "2025-07-18-083",
+   "id": "2025-07-18-182",
    "title": "腾讯云ChatBI：多表关联重磅来袭，四大能力升级提升智能分析体验",
    "topic": "ChatBI：多表关联重磅来袭，四大能力升级提升智能分析体验",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：公众号",
@@ -3083,7 +6365,7 @@
    "firstDate": "2025-07-18"
   },
   {
-   "id": "2025-07-18-084",
+   "id": "2025-07-18-183",
    "title": "行业领先！腾讯云ChatBI在中国GenBI技术能力评估中斩获六项满分！",
    "topic": "行业领先！腾讯云ChatBI在中国GenBI技术能力评估中斩获六项满分！",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：腾讯云大数据，媒体",
@@ -3110,12 +6392,13 @@
     "wedata"
    ],
    "dates": {
-    "community": "2025-07-18"
+    "community": "2025-07-18",
+    "weixin": "2024-05-31"
    },
    "firstDate": "2025-07-18"
   },
   {
-   "id": "2025-07-25-085",
+   "id": "2025-07-25-184",
    "title": "RayData赋能文旅：可视化产品提升四大场景运营效率",
    "topic": "RayData赋能文旅：可视化产品提升四大场景运营效率",
    "summary": "3D 数据可视化产品（三维数据资产呈现）　渠道：公众号",
@@ -3145,7 +6428,7 @@
    "firstDate": "2025-07-25"
   },
   {
-   "id": "2025-07-25-086",
+   "id": "2025-07-25-185",
    "title": "《TCHouse云原生数仓在AI时代的演进（内附完整视频）》",
    "topic": "《TCHouse云原生数仓在AI时代的演进（内附完整视频）》",
    "summary": "云原生数仓（TCHouse 新成员）　渠道：腾讯云大数据",
@@ -3175,7 +6458,7 @@
    "firstDate": "2025-07-25"
   },
   {
-   "id": "2025-08-01-087",
+   "id": "2025-08-01-186",
    "title": "腾讯云ChatBI全新支持“生成报告”，支持更灵活全面的分析场景",
    "topic": "ChatBI全新支持“生成报告”，支持更灵活全面的分析场景",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）　渠道：公众号",
@@ -3203,10 +6486,13 @@
    "dates": {
     "community": "2025-08-01"
    },
-   "firstDate": "2025-08-01"
+   "firstDate": "2025-08-01",
+   "altTitles": [
+    "腾讯云ChatBI重磅升级：一键生成深度洞察报告，从问数智能体跃升为决策智能体！"
+   ]
   },
   {
-   "id": "2025-08-01-088",
+   "id": "2025-08-01-187",
    "title": "腾讯云蝉联Gartner亚太区“客户之选”第一象限，Data+AI能力驱动数据管理新纪元",
    "topic": "蝉联Gartner亚太区“客户之选”第一象限，Data+AI能力驱动数据管理新纪元",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -3239,7 +6525,7 @@
    "firstDate": "2025-08-01"
   },
   {
-   "id": "2025-08-07-089",
+   "id": "2025-08-07-188",
    "title": "对抗乌卡时代：大宗贸易的数字化巨变",
    "topic": "对抗乌卡时代：大宗贸易的数字化巨变",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：自媒体董指导",
@@ -3272,7 +6558,7 @@
    "firstDate": "2025-08-07"
   },
   {
-   "id": "2025-08-07-090",
+   "id": "2025-08-07-189",
    "title": "腾讯云数据仓库 TCHouse-C 登上 clickbench 性能排行榜",
    "topic": "数据仓库 TCHouse-C 登上 clickbench 性能排行榜",
    "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）　渠道：腾讯云大数据，腾讯云，媒体",
@@ -3301,10 +6587,13 @@
    "dates": {
     "community": "2025-08-07"
    },
-   "firstDate": "2025-08-07"
+   "firstDate": "2025-08-07",
+   "altTitles": [
+    "「算数」这一块，腾讯又拿下一个全球第一"
+   ]
   },
   {
-   "id": "2025-08-08-091",
+   "id": "2025-08-08-190",
    "title": "腾讯云X中基宁波：数据中台「稳」住千亿外贸",
    "topic": "X中基宁波：数据中台「稳」住千亿外贸",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云，腾讯云大数据",
@@ -3337,7 +6626,7 @@
    "firstDate": "2025-08-08"
   },
   {
-   "id": "2025-08-08-092",
+   "id": "2025-08-08-191",
    "title": "腾讯云宋企皋：Data x AI构建数据管理新范式",
    "topic": "宋企皋：Data x AI构建数据管理新范式",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -3370,7 +6659,7 @@
    "firstDate": "2025-08-08"
   },
   {
-   "id": "2025-08-08-093",
+   "id": "2025-08-08-192",
    "title": "腾讯云携手中基宁波集团，打造算得快、看得清、走得稳的数据中台",
    "topic": "携手中基宁波集团，打造算得快、看得清、走得稳的数据中台",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据，媒体",
@@ -3403,7 +6692,105 @@
    "firstDate": "2025-08-08"
   },
   {
-   "id": "2025-09-01-094",
+   "id": "2025-08-22-193",
+   "title": "【腾讯云ES×AI实战】告别复杂！在一个技术栈内，基于混合搜索快速搭建RAG",
+   "topic": "告别复杂！在一个技术栈内，基于混合搜索快速搭建RAG",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "向量检索",
+    "RAG",
+    "混合搜索"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2025-08-22",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/150624967",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2025-08-22"
+   },
+   "firstDate": "2025-08-22"
+  },
+  {
+   "id": "2025-08-29-194",
+   "title": "2025腾讯全球数字生态大会定档！快来锁定这一专场！",
+   "topic": "2025腾讯全球数字生态大会定档！快来锁定这一专场！",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-08-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/151011412",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-08-29"
+   },
+   "firstDate": "2025-08-29"
+  },
+  {
+   "id": "2025-08-29-195",
+   "title": "Data Agent落地挑战：忽略技术框架、语义能力和运营体系，投入可能打水漂",
+   "topic": "Data Agent落地挑战：忽略技术框架、语义能力和运营体系，投入可能打水漂",
+   "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
+   "tags": [
+    "品牌发布",
+    "NL2SQL",
+    "数据分析智能体"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-08-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/151001318",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-08-29"
+   },
+   "firstDate": "2025-08-29"
+  },
+  {
+   "id": "2025-09-01-196",
    "title": "腾讯云大数据TBDS重磅升级，助力金融行业构建Data+AI一体化数智新范式",
    "topic": "TBDS重磅升级，助力金融行业构建Data+AI一体化数智新范式",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据、媒体",
@@ -3435,7 +6822,7 @@
    "firstDate": "2025-09-01"
   },
   {
-   "id": "2025-09-04-095",
+   "id": "2025-09-04-197",
    "title": "IDC MarketScape：腾讯云位居国内生成式AI数据基础设施“领导者”象限",
    "topic": "IDC MarketScape：腾讯云位居国内生成式AI数据基础设施“领导者”象限",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据、媒体",
@@ -3467,7 +6854,7 @@
    "firstDate": "2025-09-04"
   },
   {
-   "id": "2025-09-05-096",
+   "id": "2025-09-05-198",
    "title": "数字生态大会 倒计时两周！9月17日，这场直播不容错过！",
    "topic": "数字生态大会 倒计时两周！9月17日，这场直播不容错过！",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -3499,7 +6886,39 @@
    "firstDate": "2025-09-05"
   },
   {
-   "id": "2025-09-19-097",
+   "id": "2025-09-12-199",
+   "title": "腾讯云论文入选数据库顶会VLDB 2025，REDSQL技术攻克NL2SQL难点",
+   "topic": "论文入选数据库顶会VLDB 2025，REDSQL技术攻克NL2SQL难点",
+   "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
+   "tags": [
+    "品牌发布",
+    "NL2SQL",
+    "数据分析智能体"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-09-12",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/151631302",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-09-12"
+   },
+   "firstDate": "2025-09-12"
+  },
+  {
+   "id": "2025-09-19-200",
    "title": "千亿级数据秒级响应、成本降低50%，TCHouse-C云原生版在合合信息决策平台的应用",
    "topic": "千亿级数据秒级响应、成本降低50%，TCHouse-C云原生版在合合信息决策平台的应用",
    "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）　渠道：腾讯云大数据",
@@ -3531,7 +6950,7 @@
    "firstDate": "2025-09-19"
   },
   {
-   "id": "2025-09-19-098",
+   "id": "2025-09-19-201",
    "title": "腾讯云大数据Data+AI专场圆桌论坛实录",
    "topic": "Data+AI专场圆桌论坛实录",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -3564,7 +6983,7 @@
    "firstDate": "2025-09-19"
   },
   {
-   "id": "2025-09-19-099",
+   "id": "2025-09-19-202",
    "title": "腾讯云大数据升级Data+AI能力体系，构建AI-Ready的智能大数据平台",
    "topic": "升级Data+AI能力体系，构建AI-Ready的智能大数据平台",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）　渠道：腾讯云大数据、媒体",
@@ -3598,7 +7017,7 @@
    "firstDate": "2025-09-19"
   },
   {
-   "id": "2025-09-28-100",
+   "id": "2025-09-28-203",
    "title": "【Joyme】腾讯云助力Joyme出海：大数据与AI让成本减半、效率翻倍",
    "topic": "助力Joyme出海：大数据与AI让成本减半、效率翻倍",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据、媒体",
@@ -3631,7 +7050,7 @@
    "firstDate": "2025-09-28"
   },
   {
-   "id": "2025-09-28-101",
+   "id": "2025-09-28-204",
    "title": "腾讯云 WeData：中国数据治理市场份额增长第一",
    "topic": "WeData：中国数据治理市场份额增长第一",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -3663,7 +7082,7 @@
    "firstDate": "2025-09-28"
   },
   {
-   "id": "2025-09-28-102",
+   "id": "2025-09-28-205",
    "title": "腾讯云大数据data+ai转型，获得三项研报第一",
    "topic": "data+ai转型，获得三项研报第一",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云 腾讯云大数据",
@@ -3693,10 +7112,13 @@
    "dates": {
     "community": "2025-09-28"
    },
-   "firstDate": "2025-09-28"
+   "firstDate": "2025-09-28",
+   "altTitles": [
+    "腾讯云大数据，连拿三项「第一」！"
+   ]
   },
   {
-   "id": "2025-10-01-103",
+   "id": "2025-10-01-206",
    "title": "Gartner 报告海外",
    "topic": "Gartner 报告海外",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -3729,7 +7151,7 @@
    "firstDate": "2025-10-01"
   },
   {
-   "id": "2025-10-01-104",
+   "id": "2025-10-01-207",
    "title": "直播预约中 | AutoMQ 在腾讯云、腾讯音乐和京东的生产实践分享",
    "topic": "直播预约中 | AutoMQ 在腾讯云、腾讯音乐和京东的生产实践分享",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -3762,7 +7184,7 @@
    "firstDate": "2025-10-01"
   },
   {
-   "id": "2025-10-10-105",
+   "id": "2025-10-10-208",
    "title": "千亿级数据秒级响应、成本降低50%，TCHouse-C云原生版在合合信息决策平台的应用",
    "topic": "千亿级数据秒级响应、成本降低50%，TCHouse-C云原生版在合合信息决策平台的应用",
    "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）",
@@ -3794,7 +7216,7 @@
    "firstDate": "2025-10-10"
   },
   {
-   "id": "2025-10-17-106",
+   "id": "2025-10-17-209",
    "title": "Gartner发布全球数据湖仓平台市场指南：腾讯云入选，系唯一中国厂商",
    "topic": "Gartner发布全球数据湖仓平台市场指南：腾讯云入选，系唯一中国厂商",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -3826,7 +7248,7 @@
    "firstDate": "2025-10-17"
   },
   {
-   "id": "2025-10-17-107",
+   "id": "2025-10-17-210",
    "title": "腾讯云助力火花思维成功升级高性能向量化计算引擎Meson",
    "topic": "助力火花思维成功升级高性能向量化计算引擎Meson",
    "summary": "自研高性能向量化查询引擎（Spark 无感加速，TPCDS 2.7x）　渠道：腾讯云大大数据",
@@ -3857,7 +7279,7 @@
    "firstDate": "2025-10-17"
   },
   {
-   "id": "2025-10-31-108",
+   "id": "2025-10-31-211",
    "title": "从“严格模式”到金融级合规：TBDS信创数据库适配实战录",
    "topic": "从“严格模式”到金融级合规：TBDS信创数据库适配实战录",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大大数据",
@@ -3889,7 +7311,7 @@
    "firstDate": "2025-10-31"
   },
   {
-   "id": "2025-10-31-109",
+   "id": "2025-10-31-212",
    "title": "腾讯云、复旦等：利用约束的力量革新NL2SQL翻译",
    "topic": "、复旦等：利用约束的力量革新NL2SQL翻译",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -3921,7 +7343,7 @@
    "firstDate": "2025-10-31"
   },
   {
-   "id": "2025-11-14-110",
+   "id": "2025-11-14-213",
    "title": "腾讯Q3财报：「好用的AI」深入业务一线，To B营收达582亿元",
    "topic": "Q3财报：「好用的AI」深入业务一线，To B营收达582亿元",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云、腾讯云大数据",
@@ -3953,7 +7375,7 @@
    "firstDate": "2025-11-14"
   },
   {
-   "id": "2025-11-14-111",
+   "id": "2025-11-14-214",
    "title": "腾讯云TBDS在海量Iceberg的治理之路",
    "topic": "TBDS在海量Iceberg的治理之路",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据",
@@ -3985,7 +7407,40 @@
    "firstDate": "2025-11-14"
   },
   {
-   "id": "2025-12-01-112",
+   "id": "2025-11-28-215",
+   "title": "您有一份年度大数据技术干货已送达，请注意查收～",
+   "topic": "您有一份年度大数据技术干货已送达，请注意查收～",
+   "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
+   "tags": [
+    "品牌发布",
+    "品牌综述",
+    "行业观点",
+    "Data+AI"
+   ],
+   "productCenter": "zonghe",
+   "product": "综合",
+   "date": "2025-11-28",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/155388208",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "综合"
+   ],
+   "needsReview": false,
+   "centers": [
+    "zonghe"
+   ],
+   "dates": {
+    "csdn": "2025-11-28"
+   },
+   "firstDate": "2025-11-28"
+  },
+  {
+   "id": "2025-12-01-216",
    "title": "中基宁波联手腾讯云 破题大宗贸易风控难题",
    "topic": "中基宁波联手腾讯云 破题大宗贸易风控难题",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -4018,7 +7473,7 @@
    "firstDate": "2025-12-01"
   },
   {
-   "id": "2025-12-01-113",
+   "id": "2025-12-01-217",
    "title": "腾讯云大数据专家工程师孙云龙：Data+AI重构数据管理新范式",
    "topic": "专家工程师孙云龙：Data+AI重构数据管理新范式",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -4051,7 +7506,7 @@
    "firstDate": "2025-12-01"
   },
   {
-   "id": "2025-12-19-114",
+   "id": "2025-12-19-218",
    "title": "中信银行大数据核心升级项目获评信通院2025“星河”典型案例",
    "topic": "中信银行大数据核心升级项目获评信通院2025“星河”典型案例",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：媒体，大数据",
@@ -4089,7 +7544,7 @@
    "firstDate": "2025-12-19"
   },
   {
-   "id": "2025-12-26-115",
+   "id": "2025-12-26-219",
    "title": "《腾讯云wedata数据治理全面升级》",
    "topic": "《腾讯云wedata数据治理全面升级》",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云官网",
@@ -4122,7 +7577,7 @@
    "firstDate": "2025-12-26"
   },
   {
-   "id": "2025-12-26-116",
+   "id": "2025-12-26-220",
    "title": "【新闻稿】六成Top 10券商将大数据平台迁移至腾讯云",
    "topic": "六成Top 10券商将大数据平台迁移至腾讯云",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：智慧金融，腾讯云大数据",
@@ -4152,10 +7607,13 @@
    "dates": {
     "community": "2025-12-26"
    },
-   "firstDate": "2025-12-26"
+   "firstDate": "2025-12-26",
+   "altTitles": [
+    "【融合创新】六成TOP10券商选择腾讯云大数据平台，加速适配AI场景"
+   ]
   },
   {
-   "id": "2026-01-22-117",
+   "id": "2026-01-22-221",
    "title": "腾讯云与致宇信息、银兴智能达成渠道战略合作 共同推动国产化大数据平台与智能数据解决方案落地",
    "topic": "与致宇信息、银兴智能达成渠道战略合作 共同推动国产化大数据平台与智能数据解决方案落地",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）　渠道：腾讯云大数据",
@@ -4187,7 +7645,7 @@
    "firstDate": "2026-01-22"
   },
   {
-   "id": "2026-01-22-118",
+   "id": "2026-01-22-222",
    "title": "腾讯云发布面向AI的数据湖方案：TCLake+EMR打造AI-Ready数据底座",
    "topic": "发布面向AI的数据湖方案：TCLake+EMR打造AI-Ready数据底座",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）　渠道：腾讯云大数据、行业媒体",
@@ -4219,7 +7677,7 @@
    "firstDate": "2026-01-22"
   },
   {
-   "id": "2026-01-30-119",
+   "id": "2026-01-30-223",
    "title": "腾讯云WeData升级三大Data+AI能力，位居一体化数据智能平台市场第一！",
    "topic": "WeData升级三大Data+AI能力，位居一体化数据智能平台市场第一！",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
@@ -4251,7 +7709,7 @@
    "firstDate": "2026-01-30"
   },
   {
-   "id": "2026-02-01-120",
+   "id": "2026-02-01-224",
    "title": "吐梨德猫 AI Native 自媒体创作平台相关PR文章",
    "topic": "吐梨德猫 AI Native 自媒体创作平台相关PR文章",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：虎嗅、36kr、视频号、锌财经、蓝洞商业、20社等",
@@ -4284,7 +7742,7 @@
    "firstDate": "2026-02-01"
   },
   {
-   "id": "2026-02-13-121",
+   "id": "2026-02-13-225",
    "title": "WeData 2026年2月版本发布： Data+AI，从数据开发到AI落地，一站式提效全链路",
    "topic": "WeData 2026年2月版本发布： Data+AI，从数据开发到AI落地，一站式提效全链路",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -4316,7 +7774,7 @@
    "firstDate": "2026-02-13"
   },
   {
-   "id": "2026-02-13-122",
+   "id": "2026-02-13-226",
    "title": "腾讯云大数据2025年度成绩单",
    "topic": "2025年度成绩单",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）　渠道：腾讯云大数据",
@@ -4348,7 +7806,7 @@
    "firstDate": "2026-02-13"
   },
   {
-   "id": "2026-03-05-123",
+   "id": "2026-03-05-227",
    "title": "《腾讯云大数据 TCDataAgent 智能体发布与应用实战》",
    "topic": "《腾讯云大数据 TCDataAgent 智能体发布与应用实战》",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）　渠道：DatafunSummit",
@@ -4379,7 +7837,7 @@
    "firstDate": "2026-03-05"
   },
   {
-   "id": "2026-03-06-124",
+   "id": "2026-03-06-228",
    "title": "首家！腾讯云 WeData 率先通过中国信通院数智一体化平台（DIOps）技术要求专项测试",
    "topic": "首家！腾讯云 WeData 率先通过中国信通院数智一体化平台（DIOps）技术要求专项测试",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：信通院、腾讯云大数据",
@@ -4411,7 +7869,40 @@
    "firstDate": "2026-03-06"
   },
   {
-   "id": "2026-03-27-125",
+   "id": "2026-03-13-229",
+   "title": "加速Data+AI一体化落地！腾讯云WeData首家通过信通院DIOps技术测试",
+   "topic": "加速Data+AI一体化落地！腾讯云WeData首家通过信通院DIOps技术测试",
+   "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
+   "tags": [
+    "品牌发布",
+    "数据治理",
+    "Data+AI",
+    "信创"
+   ],
+   "productCenter": "wedata",
+   "product": "WeData",
+   "date": "2026-03-13",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/159041761",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "WeData"
+   ],
+   "needsReview": false,
+   "centers": [
+    "wedata"
+   ],
+   "dates": {
+    "csdn": "2026-03-13"
+   },
+   "firstDate": "2026-03-13"
+  },
+  {
+   "id": "2026-03-27-230",
    "title": "存算分离，性能跃升：盖雅工场TCHouse-D 3.0升级实现查询效率再提升60%",
    "topic": "存算分离，性能跃升：盖雅工场TCHouse-D 3.0升级实现查询效率再提升60%",
    "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）　渠道：腾讯云大数据",
@@ -4443,7 +7934,7 @@
    "firstDate": "2026-03-27"
   },
   {
-   "id": "2026-04-03-126",
+   "id": "2026-04-03-231",
    "title": "腾讯云ES AI搜索最佳实践：基于ES与Dify的企业级RAG应用方案",
    "topic": "ES AI搜索最佳实践：基于ES与Dify的企业级RAG应用方案",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）　渠道：腾讯云大数据",
@@ -4475,7 +7966,7 @@
    "firstDate": "2026-04-03"
   },
   {
-   "id": "2026-04-03-127",
+   "id": "2026-04-03-232",
    "title": "腾讯云一体化数据智能平台 WeData，助力企业筑牢AI Ready的数据底座",
    "topic": "一体化数据智能平台 WeData，助力企业筑牢AI Ready的数据底座",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）　渠道：腾讯云大数据",
@@ -4507,7 +7998,7 @@
    "firstDate": "2026-04-03"
   },
   {
-   "id": "2026-04-10-128",
+   "id": "2026-04-10-233",
    "title": "合规正在重塑中国企业出海的底层逻辑——从数据与技术舆情看新一轮全球化竞争",
    "topic": "合规正在重塑中国企业出海的底层逻辑——从数据与技术舆情看新一轮全球化竞争",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -4541,7 +8032,7 @@
    "prevDate": "2026-04-13"
   },
   {
-   "id": "2026-04-17-129",
+   "id": "2026-04-17-234",
    "title": "腾讯云大数据出海实践：一套架构支撑跨国企业的全球数据平台",
    "topic": "出海实践：一套架构支撑跨国企业的全球数据平台",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -4575,7 +8066,7 @@
    "prevDate": "2026-04-20"
   },
   {
-   "id": "2026-04-24-130",
+   "id": "2026-04-24-235",
    "title": "TBDS面向AI时代构建多模态数据湖解决方案",
    "topic": "TBDS面向AI时代构建多模态数据湖解决方案",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -4609,7 +8100,7 @@
    "prevDate": "2026-04-27"
   },
   {
-   "id": "2026-05-08-131",
+   "id": "2026-05-08-236",
    "title": "ES实战 | 干掉 Python 中间件！Elasticsearch 原生 NER，数据写入那一刻就已经“读懂”了",
    "topic": "ES实战 | 干掉 Python 中间件！Elasticsearch 原生 NER，数据写入那一刻就已经“读懂”了",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -4643,7 +8134,7 @@
    "prevDate": "2026-05-09"
   },
   {
-   "id": "2026-05-15-132",
+   "id": "2026-05-15-237",
    "title": "腾讯云联合复旦大学提出 CYANSQL：基于聚类的Test-Time Scaling方法，提升复杂 NL2SQL 生成能力",
    "topic": "联合复旦大学提出 CYANSQL：基于聚类的Test-Time Scaling方法，提升复杂 NL2SQL 生成能力",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -4676,7 +8167,7 @@
    "prevDate": "2026-05-18"
   },
   {
-   "id": "2026-05-21-133",
+   "id": "2026-05-21-238",
    "title": "欢迎新Buddy：DataBuddy",
    "topic": "欢迎新Buddy：DataBuddy",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -4710,7 +8201,7 @@
    "prevDate": "2026-05-22"
   },
   {
-   "id": "2026-05-21-134",
+   "id": "2026-05-21-239",
    "title": "腾讯云与 CCSA TC601 联合发布白皮书，提出 Data+AI 时代大数据平台融合创新演进路径",
    "topic": "与 CCSA TC601 联合发布白皮书，提出 Data+AI 时代大数据平台融合创新演进路径",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -4744,7 +8235,7 @@
    "prevDate": "2026-05-22"
   },
   {
-   "id": "2026-05-29-135",
+   "id": "2026-05-29-240",
    "title": "TCIceberg 实时入湖：百万级/秒背后的六大技术",
    "topic": "TCIceberg 实时入湖：百万级/秒背后的六大技术",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -4778,7 +8269,7 @@
    "prevDate": "2026-06-01"
   },
   {
-   "id": "2026-06-04-136",
+   "id": "2026-06-04-241",
    "title": "收好这份参会指南！明日与腾讯云大数据共同探索Agentic AI浪潮下的企业数智融合新范式",
    "topic": "收好这份参会指南！明日与腾讯云大数据共同探索Agentic AI浪潮下的企业数智融合新范式",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -4811,7 +8302,7 @@
    "prevDate": "2026-06-05"
   },
   {
-   "id": "2026-06-05-137",
+   "id": "2026-06-05-242",
    "title": "一图看懂腾讯云Agent-Ready数据平台",
    "topic": "一图看懂腾讯云Agent-Ready数据平台",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -4845,7 +8336,7 @@
    "prevDate": "2026-06-08"
   },
   {
-   "id": "2026-06-05-138",
+   "id": "2026-06-05-243",
    "title": "腾讯云面向Agent升级数据平台：DataBuddy、WeData与AI原生数据底座亮相",
    "topic": "面向Agent升级数据平台：DataBuddy、WeData与AI原生数据底座亮相",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
@@ -4880,7 +8371,7 @@
    "prevDate": "2026-06-08"
   },
   {
-   "id": "2026-06-11-139",
+   "id": "2026-06-11-244",
    "title": "【计算智能】ES x ADP 打通，成为 ADP 知识库存储企业级首选",
    "topic": "ES x ADP 打通，成为 ADP 知识库存储企业级首选",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -4914,7 +8405,7 @@
    "prevDate": "2026-06-12"
   },
   {
-   "id": "2026-06-11-140",
+   "id": "2026-06-11-245",
    "title": "腾讯云大数据：从 AI-Ready 到 Agent-Ready，AI 原生数据底座全栈升级",
    "topic": "从 AI-Ready 到 Agent-Ready，AI 原生数据底座全栈升级",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
@@ -4947,7 +8438,7 @@
    "prevDate": "2026-06-12"
   },
   {
-   "id": "2026-06-18-141",
+   "id": "2026-06-18-246",
    "title": "腾讯云TBDS面向AI时代的多模态智算平台，助力企业AI转型",
    "topic": "TBDS面向AI时代的多模态智算平台，助力企业AI转型",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -4983,7 +8474,7 @@
    "prevDate": "2026-06-23"
   },
   {
-   "id": "2026-06-18-142",
+   "id": "2026-06-18-247",
    "title": "腾讯云大数据计算智能：从结构化 SQL 到多模态 AI Workload 的融合范式",
    "topic": "计算智能：从结构化 SQL 到多模态 AI Workload 的融合范式",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -5021,7 +8512,7 @@
    "prevDate": "2026-06-23"
   },
   {
-   "id": "2026-06-26-143",
+   "id": "2026-06-26-248",
    "title": "你的AI为什么总落不了地？腾讯云DataBuddy用DIOps给了一种解法",
    "topic": "你的AI为什么总落不了地？腾讯云DataBuddy用DIOps给了一种解法",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -5055,7 +8546,7 @@
    "prevDate": "2026-07-06"
   },
   {
-   "id": "2026-06-26-144",
+   "id": "2026-06-26-249",
    "title": "让数据平台为Agent而生：存储智能与下一代Agentic Lakehouse",
    "topic": "让数据平台为Agent而生：存储智能与下一代Agentic Lakehouse",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
@@ -5089,7 +8580,7 @@
    "prevDate": "2026-07-06"
   },
   {
-   "id": "2026-07-03-145",
+   "id": "2026-07-03-250",
    "title": "2026 Elastic Meetup 深圳站报名开启",
    "topic": "2026 Elastic Meetup 深圳站报名开启",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -5123,41 +8614,7 @@
    "prevDate": "2026-07-06"
   },
   {
-   "id": "2026-07-03-146",
-   "title": "腾讯云大数据携手工商银行——存算分离架构落地实践，共绘数智金融新蓝图",
-   "topic": "携手工商银行——存算分离架构落地实践，共绘数智金融新蓝图",
-   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
-   "tags": [
-    "品牌发布",
-    "私有化",
-    "信创",
-    "湖仓一体"
-   ],
-   "productCenter": "tbds",
-   "product": "TBDS",
-   "date": "2026-07-03",
-   "abc": "B",
-   "platform": "腾讯云大数据 公众号",
-   "link": "https://cloud.tencent.com/developer/article/2703721",
-   "verify": "",
-   "linkSrc": "腾讯云开发者社区（公众号同步）",
-   "src": "community",
-   "products": [
-    "TBDS"
-   ],
-   "needsReview": false,
-   "centers": [
-    "tbds"
-   ],
-   "dates": {
-    "community": "2026-07-03",
-    "weixin": "2026-07-26"
-   },
-   "firstDate": "2026-07-03",
-   "prevDate": "2026-07-06"
-  },
-  {
-   "id": "2026-07-03-147",
+   "id": "2026-07-03-251",
    "title": "腾讯云数据智能：构建可信、可控、可演进的Data Agent",
    "topic": "数据智能：构建可信、可控、可演进的Data Agent",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -5192,7 +8649,40 @@
    "prevDate": "2026-07-06"
   },
   {
-   "id": "2026-07-10-148",
+   "id": "2026-07-06-252",
+   "title": "腾讯云大数据携手工商银行——存算分离架构落地实践，共绘数智金融新蓝图",
+   "topic": "携手工商银行——存算分离架构落地实践，共绘数智金融新蓝图",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2026-07-06",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://cloud.tencent.com/developer/article/2703721",
+   "verify": "",
+   "linkSrc": "腾讯云开发者社区（公众号同步）",
+   "src": "community",
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "community": "2026-07-06",
+    "weixin": "2026-07-26"
+   },
+   "firstDate": "2026-07-06"
+  },
+  {
+   "id": "2026-07-10-253",
    "title": "别再写SQL了！DataBuddy数据工程实践指南来了",
    "topic": "别再写SQL了！DataBuddy数据工程实践指南来了",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -5229,7 +8719,7 @@
    "prevDate": "2026-07-13"
   },
   {
-   "id": "2026-07-10-149",
+   "id": "2026-07-10-254",
    "title": "国内首个生产级Spark+Ray智能数据湖平台来了！",
    "topic": "国内首个生产级Spark+Ray智能数据湖平台来了！",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5265,7 +8755,7 @@
    "prevDate": "2026-07-13"
   },
   {
-   "id": "2026-07-17-150",
+   "id": "2026-07-17-255",
    "title": "从「人操作工具」到「Agent替人干活」：拆解DataBuddy的三大设计哲学",
    "topic": "从「人操作工具」到「Agent替人干活」：拆解DataBuddy的三大设计哲学",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -5301,7 +8791,7 @@
    "prevDate": "2026-07-20"
   },
   {
-   "id": "2026-07-17-151",
+   "id": "2026-07-17-256",
    "title": "让Spark和Ray跑在同一平台：腾讯云AI DLC即将发布",
    "topic": "让Spark和Ray跑在同一平台：腾讯云AI DLC即将发布",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5335,7 +8825,7 @@
    "prevDate": "2026-07-20"
   },
   {
-   "id": "2026-07-17-152",
+   "id": "2026-07-17-257",
    "title": "越智能，越难运维？数据平台需要新一代系统智能升级",
    "topic": "越智能，越难运维？数据平台需要新一代系统智能升级",
    "summary": "AI 驱动大数据自治运维（调优/运维/预测三 Agent）",
@@ -5370,7 +8860,7 @@
    "prevDate": "2026-07-20"
   },
   {
-   "id": "2026-07-25-153",
+   "id": "2026-07-25-258",
    "title": "腾讯云发布智能数据湖计算AI DLC  支持Spark和Ray同一平台运行",
    "topic": "发布智能数据湖计算AI DLC  支持Spark和Ray同一平台运行",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5406,7 +8896,7 @@
    "prevDate": "2026-07-27"
   },
   {
-   "id": "2026-07-28-154",
+   "id": "2026-07-28-259",
    "title": "DataBuddy正式面向海外开放免费体验！",
    "topic": "DataBuddy正式面向海外开放免费体验！",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -5440,7 +8930,7 @@
    "firstDate": "2026-07-28"
   },
   {
-   "id": "2026-08-05-155",
+   "id": "2026-08-05-260",
    "title": "从多模态数据处理到模型训练：腾讯云EMR-Ray打通Data+AI全流程",
    "topic": "从多模态数据处理到模型训练：腾讯云EMR-Ray打通Data+AI全流程",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -5476,7 +8966,7 @@
    "firstDate": "2026-08-05"
   },
   {
-   "id": "2026-08-05-156",
+   "id": "2026-08-05-261",
    "title": "基于Ray构建企业级多模态数据智算平台与一体化实践",
    "topic": "基于Ray构建企业级多模态数据智算平台与一体化实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -5510,7 +9000,7 @@
    "firstDate": "2026-08-05"
   },
   {
-   "id": "2026-08-05-157",
+   "id": "2026-08-05-262",
    "title": "腾讯云智能数据湖计算AI DLC发布会回顾：Spark+Ray一体化，面向Agent重构数据底座",
    "topic": "智能数据湖计算AI DLC发布会回顾：Spark+Ray一体化，面向Agent重构数据底座",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5547,7 +9037,7 @@
    "firstDate": "2026-08-05"
   },
   {
-   "id": "2026-08-07-158",
+   "id": "2026-08-07-263",
    "title": "报名开启｜腾讯云 × Elastic AI搜索技术大会，8月21日深圳见",
    "topic": "报名开启｜腾讯云 × Elastic AI搜索技术大会，8月21日深圳见",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -5581,7 +9071,7 @@
    "firstDate": "2026-08-07"
   },
   {
-   "id": "2026-08-07-159",
+   "id": "2026-08-07-264",
    "title": "腾讯云AI Native数据平台功能发布合集【7月】",
    "topic": "AI Native数据平台功能发布合集【7月】",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -5617,7 +9107,7 @@
    "firstDate": "2026-08-07"
   },
   {
-   "id": "2026-08-25-160",
+   "id": "2026-08-25-265",
    "title": "腾讯云与Elastic战略合作再升级，共筑AI时代上下文基础设施",
    "topic": "与Elastic战略合作再升级，共筑AI时代上下文基础设施",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -5651,7 +9141,7 @@
    "firstDate": "2026-08-25"
   },
   {
-   "id": "2026-08-25-161",
+   "id": "2026-08-25-266",
    "title": "腾讯刷新TPC-DS世界纪录，100TB数据分析性能提升10倍",
    "topic": "刷新TPC-DS世界纪录，100TB数据分析性能提升10倍",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5685,7 +9175,7 @@
    "firstDate": "2026-08-25"
   },
   {
-   "id": "2026-08-26-162",
+   "id": "2026-08-26-267",
    "title": "AI时代的数据基础设施展望",
    "topic": "AI时代的数据基础设施展望",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -5719,7 +9209,7 @@
    "firstDate": "2026-08-26"
   },
   {
-   "id": "2026-08-27-163",
+   "id": "2026-08-27-268",
    "title": "腾讯云大数据接入 WorkBuddy：为 Agent 平台引入 Data+AI 专业智能体",
    "topic": "接入 WorkBuddy：为 Agent 平台引入 Data+AI 专业智能体",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -5751,7 +9241,7 @@
    "firstDate": "2026-08-27"
   },
   {
-   "id": "2026-08-31-164",
+   "id": "2026-08-31-269",
    "title": "腾讯云TCHouse AI Function发布：一行SQL调用大模型，Token成本最高降99.8%",
    "topic": "TCHouse AI Function发布：一行SQL调用大模型，Token成本最高降99.8%",
    "summary": "云原生数仓（TCHouse 新成员）",
@@ -5781,7 +9271,7 @@
    "firstDate": "2026-08-31"
   },
   {
-   "id": "2026-09-01-165",
+   "id": "2026-09-01-270",
    "title": "AI Native数据湖的Spark+Ray一体化实践",
    "topic": "AI Native数据湖的Spark+Ray一体化实践",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
@@ -5815,7 +9305,7 @@
    "firstDate": "2026-09-01"
   },
   {
-   "id": "2026-09-01-166",
+   "id": "2026-09-01-271",
    "title": "DataBuddy数据语义驱动的企业Agent Runtime实践",
    "topic": "DataBuddy数据语义驱动的企业Agent Runtime实践",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -5847,7 +9337,7 @@
    "firstDate": "2026-09-01"
   },
   {
-   "id": "2026-09-01-167",
+   "id": "2026-09-01-272",
    "title": "TBDS+统一推理服务：加速企业级大模型与异构算力的深度融合落地",
    "topic": "TBDS+统一推理服务：加速企业级大模型与异构算力的深度融合落地",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -5879,7 +9369,7 @@
    "firstDate": "2026-09-01"
   },
   {
-   "id": "2026-09-04-168",
+   "id": "2026-09-04-273",
    "title": "腾讯云TCDataAgent助力人民政协报打造智能数据问答系统",
    "topic": "TCDataAgent助力人民政协报打造智能数据问答系统",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -5910,7 +9400,7 @@
    "firstDate": "2026-09-04"
   },
   {
-   "id": "2026-09-07-169",
+   "id": "2026-09-07-274",
    "title": "腾讯云AI Native数据平台功能发布合集【8月】",
    "topic": "AI Native数据平台功能发布合集【8月】",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -5943,7 +9433,7 @@
    "firstDate": "2026-09-07"
   },
   {
-   "id": "2026-09-08-170",
+   "id": "2026-09-08-275",
    "title": "腾讯云智能数据湖计算AI DLC三大核心引擎解读:TCRay/Xpark/Meson",
    "topic": "智能数据湖计算AI DLC三大核心引擎解读:TCRay/Xpark/Meson",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -5979,7 +9469,7 @@
    "firstDate": "2026-09-08"
   },
   {
-   "id": "2026-09-10-171",
+   "id": "2026-09-10-276",
    "title": "Search AI Engine：腾讯云ES千亿级混合检索架构演进",
    "topic": "Search AI Engine：腾讯云ES千亿级混合检索架构演进",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -6011,7 +9501,7 @@
    "firstDate": "2026-09-10"
   },
   {
-   "id": "2026-09-11-172",
+   "id": "2026-09-11-277",
    "title": "DataBuddy接入WorkBuddy开放平台：把「一个数据团队」搬进了你的聊天框",
    "topic": "DataBuddy接入WorkBuddy开放平台：把「一个数据团队」搬进了你的聊天框",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6045,7 +9535,7 @@
    "prevDate": "2026-09-15"
   },
   {
-   "id": "2026-09-17-173",
+   "id": "2026-09-17-278",
    "title": "预告｜Data Agent升级发布：从大数据分析到Data+AI数字员工",
    "topic": "预告｜Data Agent升级发布：从大数据分析到Data+AI数字员工",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -6078,7 +9568,7 @@
    "prevDate": "2026-09-20"
   },
   {
-   "id": "2026-09-18-174",
+   "id": "2026-09-18-279",
    "title": "ima基于腾讯云ES的千亿级AI知识库架构实践",
    "topic": "ima基于腾讯云ES的千亿级AI知识库架构实践",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -6112,7 +9602,105 @@
    "prevDate": "2026-09-20"
   },
   {
-   "id": "2026-10-13-175",
+   "id": "2026-09-24-280",
+   "title": "从上线到长期运营：TBDS+企业级管控如何应对五类长期运营挑战",
+   "topic": "从上线到长期运营：TBDS+企业级管控如何应对五类长期运营挑战",
+   "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
+   "tags": [
+    "品牌发布",
+    "私有化",
+    "信创",
+    "湖仓一体"
+   ],
+   "productCenter": "tbds",
+   "product": "TBDS",
+   "date": "2026-09-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/166487433",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TBDS"
+   ],
+   "needsReview": false,
+   "centers": [
+    "tbds"
+   ],
+   "dates": {
+    "csdn": "2026-09-24"
+   },
+   "firstDate": "2026-09-24"
+  },
+  {
+   "id": "2026-09-24-281",
+   "title": "从推理到构建：腾讯云ES如何让企业Agent从「能用」走向「好用」",
+   "topic": "从推理到构建：腾讯云ES如何让企业Agent从「能用」走向「好用」",
+   "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
+   "tags": [
+    "品牌发布",
+    "自研内核",
+    "向量检索",
+    "RAG"
+   ],
+   "productCenter": "base",
+   "product": "ES",
+   "date": "2026-09-24",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/166487254",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "ES"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2026-09-24"
+   },
+   "firstDate": "2026-09-24"
+  },
+  {
+   "id": "2026-09-29-282",
+   "title": "腾讯云数据智能体TCDataAgent升级：大数据平台不只“给人用”，也要“给Agent用”",
+   "topic": "数据智能体TCDataAgent升级：大数据平台不只“给人用”，也要“给Agent用”",
+   "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
+   "tags": [
+    "品牌发布",
+    "NL2SQL",
+    "数据分析智能体"
+   ],
+   "productCenter": "base",
+   "product": "TCDataAgent",
+   "date": "2026-09-29",
+   "abc": "B",
+   "platform": "腾讯云大数据 公众号",
+   "link": "https://blog.csdn.net/cloudbigdata/article/details/166844818",
+   "verify": "",
+   "linkSrc": "CSDN 官方账号（公众号发布）",
+   "src": "csdn",
+   "_fromCsdn": true,
+   "products": [
+    "TCDataAgent"
+   ],
+   "needsReview": false,
+   "centers": [
+    "base"
+   ],
+   "dates": {
+    "csdn": "2026-09-29"
+   },
+   "firstDate": "2026-09-29"
+  },
+  {
+   "id": "2026-10-13-283",
    "title": "从辅助驾驶到自主闭环：腾讯云ES的Agentic AIOps实践",
    "topic": "从辅助驾驶到自主闭环：腾讯云ES的Agentic AIOps实践",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -6143,7 +9731,7 @@
    "firstDate": "2026-10-13"
   },
   {
-   "id": "2026-10-13-176",
+   "id": "2026-10-13-284",
    "title": "本体立骨架，语义供刻度——DataBuddy对企业AI语义架构的一次完整回答",
    "topic": "本体立骨架，语义供刻度——DataBuddy对企业AI语义架构的一次完整回答",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6175,7 +9763,7 @@
    "firstDate": "2026-10-13"
   },
   {
-   "id": "2026-10-19-177",
+   "id": "2026-10-19-285",
    "title": "DataBuddy私有化版本正式上线",
    "topic": "DataBuddy私有化版本正式上线",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6207,7 +9795,7 @@
    "firstDate": "2026-10-19"
   },
   {
-   "id": "2026-10-19-178",
+   "id": "2026-10-19-286",
    "title": "腾讯云AI Native数据平台功能发布合集【9月】",
    "topic": "AI Native数据平台功能发布合集【9月】",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
@@ -6239,7 +9827,7 @@
    "firstDate": "2026-10-19"
   },
   {
-   "id": "2026-10-20-179",
+   "id": "2026-10-20-287",
    "title": "10月30日深圳｜从数据基础设施到Physical AI：腾讯云大数据专场全景剧透",
    "topic": "10月30日深圳｜从数据基础设施到Physical AI：腾讯云大数据专场全景剧透",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -6271,7 +9859,7 @@
    "firstDate": "2026-10-20"
   },
   {
-   "id": "2026-10-22-180",
+   "id": "2026-10-22-288",
    "title": "打造你的数据虚拟员工：腾讯云TCDataAgent数据智能解决方案",
    "topic": "打造你的数据虚拟员工：腾讯云TCDataAgent数据智能解决方案",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
@@ -6303,7 +9891,7 @@
    "firstDate": "2026-10-22"
   },
   {
-   "id": "2026-10-26-181",
+   "id": "2026-10-26-289",
    "title": "直播预告｜WorkBuddy同源数据智能体工作台DataBuddy全新升级！",
    "topic": "直播预告｜WorkBuddy同源数据智能体工作台DataBuddy全新升级！",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6335,7 +9923,7 @@
    "firstDate": "2026-10-26"
   },
   {
-   "id": "2026-10-27-182",
+   "id": "2026-10-27-290",
    "title": "腾讯云+TBDS+智算平台：多模态数据处理与机器学习一体化实践",
    "topic": "+TBDS+智算平台：多模态数据处理与机器学习一体化实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
@@ -6367,7 +9955,7 @@
    "firstDate": "2026-10-27"
   },
   {
-   "id": "2026-10-30-183",
+   "id": "2026-10-30-291",
    "title": "腾讯云发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
    "topic": "发布一站式多模态数据处理与模型训推方案，助力Physical AI释放生产力",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6401,7 +9989,7 @@
    "firstDate": "2026-10-30"
   },
   {
-   "id": "2026-11-09-184",
+   "id": "2026-11-09-292",
    "title": "腾讯云推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
    "topic": "推出物理AI平台—格物（XPhysis），让AI从理解世界走向改变世界",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
@@ -6433,7 +10021,7 @@
    "firstDate": "2026-11-09"
   },
   {
-   "id": "2026-11-13-185",
+   "id": "2026-11-13-293",
    "title": "DataBuddy在赛迪、沙利文Data Agent市场报告中位列双榜第一！",
    "topic": "DataBuddy在赛迪、沙利文Data Agent市场报告中位列双榜第一！",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
@@ -6465,7 +10053,7 @@
    "firstDate": "2026-11-13"
   },
   {
-   "id": "2026-11-16-186",
+   "id": "2026-11-16-294",
    "title": "物理AI圆桌实录：机器人该用什么大脑，数据飞轮如何转起来？",
    "topic": "物理AI圆桌实录：机器人该用什么大脑，数据飞轮如何转起来？",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
@@ -6497,7 +10085,7 @@
    "firstDate": "2026-11-16"
   },
   {
-   "id": "2026-11-18-187",
+   "id": "2026-11-18-295",
    "title": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
    "topic": "东南亚首例！腾讯云助力正大Makro完成大型复杂数据平台整合",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
@@ -6531,7 +10119,7 @@
    "firstDate": "2026-11-18"
   },
   {
-   "id": "2026-11-19-188",
+   "id": "2026-11-19-296",
    "title": "腾讯云AI Native数据平台功能发布合集【10月】",
    "topic": "AI Native数据平台功能发布合集【10月】",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
@@ -6564,7 +10152,7 @@
    "firstDate": "2026-11-19"
   },
   {
-   "id": "2026-11-24-189",
+   "id": "2026-11-24-297",
    "title": "从模型文件到生产服务：腾讯云TBDS统一推理服务平台的企业实践",
    "topic": "从模型文件到生产服务：腾讯云TBDS统一推理服务平台的企业实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
