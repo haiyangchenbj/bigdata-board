@@ -396,7 +396,7 @@
    "topic": "十倍性价比蜕变：腾讯云ES全新架构助力日志场景降本增效",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自研内核",
     "向量检索",
     "RAG"
@@ -404,7 +404,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-04-12",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/137701578",
    "verify": "",
@@ -596,7 +596,7 @@
    "topic": "查收一份来自南极的Iceberg数据治理指南",
    "summary": "万亿级全场景异构数据源集成平台（Apache InLong）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "数据集成",
     "InLong",
     "批流一体"
@@ -604,7 +604,7 @@
    "productCenter": "wedata",
    "product": "DataInLong",
    "date": "2024-05-20",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/139079862",
    "verify": "",
@@ -631,7 +631,7 @@
    "topic": "ES Serverless x TKE，分钟级低门槛实现一站式可观测容器日志分析",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -639,7 +639,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-05-24",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/139188330",
    "verify": "",
@@ -828,7 +828,7 @@
    "topic": "数据仓库 TCHouse-C 自研实时数据更新方案，性能提升超10倍！",
    "summary": "全托管实时 OLAP 数仓（100% 兼容 ClickHouse）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "OLAP",
     "ClickHouse兼容",
     "冷热分层"
@@ -836,7 +836,7 @@
    "productCenter": "base",
    "product": "TCHouse-C",
    "date": "2024-05-31",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/139364445",
    "verify": "",
@@ -1123,7 +1123,7 @@
    "topic": "十大 Feature：腾讯云数据仓库TCHouse-D 2.0内核引擎全新升级",
    "summary": "全托管实时 OLAP 分析数仓（Apache Doris，3.0 存算分离）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "实时数仓",
     "Apache Doris",
     "存算分离"
@@ -1131,7 +1131,7 @@
    "productCenter": "base",
    "product": "TCHouse-D",
    "date": "2024-06-21",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/139873985",
    "verify": "",
@@ -1422,7 +1422,7 @@
    "topic": "最佳实践：基于腾讯云 ES 的机器学习功能，实现一站式 NLP 语义聚合",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -1430,7 +1430,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-07-12",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/140392225",
    "verify": "",
@@ -1455,7 +1455,7 @@
    "topic": "OpenAI 收购 Rockset：大模型如何使用 OLAP 赋能实时洞察业务场景",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -1463,7 +1463,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2024-07-19",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/140564725",
    "verify": "",
@@ -1488,7 +1488,7 @@
    "topic": "ES 之日志分析新范式：10 倍性价比提升！基于 ES Serverless 完成审计日志溯源...",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -1496,7 +1496,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-07-19",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/140565121",
    "verify": "",
@@ -1653,7 +1653,7 @@
    "topic": "WeData Notebook：数据科学家的最佳拍档",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "数据治理",
     "Data+AI",
     "信创"
@@ -1661,7 +1661,7 @@
    "productCenter": "wedata",
    "product": "WeData",
    "date": "2024-07-26",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/140728096",
    "verify": "",
@@ -1752,7 +1752,7 @@
    "topic": "ES向量功能窥探系列（一）：混合搜索功能初探与自研特性增强",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -1760,7 +1760,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-08-02",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/140924637",
    "verify": "",
@@ -1982,14 +1982,14 @@
    "topic": "BI：从数据到商业智能与决策的“捷径”",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自助BI",
     "敏捷分析"
    ],
    "productCenter": "wedata",
    "product": "腾讯云BI",
    "date": "2024-08-16",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/141278882",
    "verify": "",
@@ -2080,7 +2080,7 @@
    "topic": "日志分析新范式：手把手教你用Filebeat导入腾讯云ES",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -2088,7 +2088,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-08-23",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/141491217",
    "verify": "",
@@ -2113,7 +2113,7 @@
    "topic": "WeData Notebook探索：从大数据迈向数据科学",
    "summary": "Data+AI 一体化数据智能平台（IDC 份额第二 + DIOps 首家认证）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "数据治理",
     "Data+AI",
     "信创"
@@ -2121,7 +2121,7 @@
    "productCenter": "wedata",
    "product": "WeData",
    "date": "2024-08-23",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/141491332",
    "verify": "",
@@ -2279,7 +2279,7 @@
    "topic": "RAG风口十问：大数据与AI是价值落地还是过度炒作？",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -2287,7 +2287,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2024-09-19",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/142379002",
    "verify": "",
@@ -2444,7 +2444,7 @@
    "topic": "从数据湖到元数据湖——TBDS新一代元数据湖管理",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -2452,7 +2452,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2024-09-25",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/142540335",
    "verify": "",
@@ -2543,7 +2543,7 @@
    "topic": "RAG 实践：腾讯云ES&混元，十分钟构建你的专属 AI 助手",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -2551,7 +2551,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-10-09",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/142831066",
    "verify": "",
@@ -2609,7 +2609,7 @@
    "topic": "解锁潜能，腾讯轻联助力政企构建API 开放共享平台",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -2617,7 +2617,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2024-10-09",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/142829491",
    "verify": "",
@@ -2711,7 +2711,7 @@
    "topic": "深入腾讯云TBDS: 湖仓架构下存储自动化治理实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -2719,7 +2719,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2024-10-16",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/143153085",
    "verify": "",
@@ -2744,14 +2744,14 @@
    "topic": "BI-数据应用底座引擎的集成方式与能力",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自助BI",
     "敏捷分析"
    ],
    "productCenter": "wedata",
    "product": "腾讯云BI",
    "date": "2024-10-16",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/143165969",
    "verify": "",
@@ -2908,14 +2908,14 @@
    "topic": "BI：助力企业数据决策的高效工具",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自助BI",
     "敏捷分析"
    ],
    "productCenter": "wedata",
    "product": "腾讯云BI",
    "date": "2024-11-08",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/143638286",
    "verify": "",
@@ -2940,13 +2940,13 @@
    "topic": "数仓 TCHouse:基于 zero ETL，实现事务",
    "summary": "云原生数仓（TCHouse 新成员）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "云原生数仓"
    ],
    "productCenter": "base",
    "product": "TCHouse",
    "date": "2024-11-08",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/143640658",
    "verify": "",
@@ -3070,14 +3070,14 @@
    "topic": "ChatBI：基于大模型的效果调优方案探索",
    "summary": "全流程敏捷自助式 BI 平台（40+ 组件，多端适配）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自助BI",
     "敏捷分析"
    ],
    "productCenter": "wedata",
    "product": "ChatBI",
    "date": "2024-11-22",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/144003539",
    "verify": "",
@@ -3103,7 +3103,7 @@
    "topic": "轻联&企业微信企业效能提升：连接场景全解析",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -3111,7 +3111,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2024-11-22",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/143991264",
    "verify": "",
@@ -3595,7 +3595,7 @@
    "topic": "ES：一站式 RAG 方案，开启智能搜索新时代",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -3603,7 +3603,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2024-12-19",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/144599319",
    "verify": "",
@@ -3628,14 +3628,14 @@
    "topic": "直面海量数据集成挑战，驱动企业智能决策",
    "summary": "万亿级全场景异构数据源集成平台（Apache InLong）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "数据集成",
     "InLong"
    ],
    "productCenter": "wedata",
    "product": "DataInLong",
    "date": "2024-12-27",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/144780716",
    "verify": "",
@@ -4294,7 +4294,7 @@
    "topic": "节省 90% 存储！源码级揭秘腾讯云 ES 向量搜索的优化之道",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -4302,7 +4302,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2025-02-21",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/145789314",
    "verify": "",
@@ -6697,7 +6697,7 @@
    "topic": "告别复杂！在一个技术栈内，基于混合搜索快速搭建RAG",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -6705,7 +6705,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2025-08-22",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/150624967",
    "verify": "",
@@ -6763,14 +6763,14 @@
    "topic": "Data Agent落地挑战：忽略技术框架、语义能力和运营体系，投入可能打水漂",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "NL2SQL",
     "数据分析智能体"
    ],
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2025-08-29",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/151001318",
    "verify": "",
@@ -7412,7 +7412,7 @@
    "topic": "您有一份年度大数据技术干货已送达，请注意查收～",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -7420,7 +7420,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2025-11-28",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/155388208",
    "verify": "",
@@ -8071,7 +8071,7 @@
    "topic": "TBDS面向AI时代构建多模态数据湖解决方案",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -8079,7 +8079,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-04-24",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2661089",
    "verify": "",
@@ -8105,7 +8105,7 @@
    "topic": "ES实战 | 干掉 Python 中间件！Elasticsearch 原生 NER，数据写入那一刻就已经“读懂”了",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "向量检索",
     "RAG",
     "混合搜索"
@@ -8113,7 +8113,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2026-05-08",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2666306",
    "verify": "",
@@ -8139,14 +8139,14 @@
    "topic": "联合复旦大学提出 CYANSQL：基于聚类的Test-Time Scaling方法，提升复杂 NL2SQL 生成能力",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "NL2SQL",
     "数据分析智能体"
    ],
    "productCenter": "base",
    "product": "TCDataAgent",
    "date": "2026-05-15",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2670027",
    "verify": "",
@@ -8240,7 +8240,7 @@
    "topic": "TCIceberg 实时入湖：百万级/秒背后的六大技术",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "实时湖仓",
     "Iceberg",
     "Serverless"
@@ -8248,7 +8248,7 @@
    "productCenter": "base",
    "product": "DLC",
    "date": "2026-05-29",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2679743",
    "verify": "",
@@ -8307,7 +8307,7 @@
    "topic": "一图看懂腾讯云Agent-Ready数据平台",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -8315,7 +8315,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2026-06-05",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2684076",
    "verify": "",
@@ -8443,7 +8443,7 @@
    "topic": "TBDS面向AI时代的多模态智算平台，助力企业AI转型",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -8451,7 +8451,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-06-18",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2696189",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/162635388",
@@ -8479,7 +8479,7 @@
    "topic": "计算智能：从结构化 SQL 到多模态 AI Workload 的融合范式",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "存算分离",
     "弹性伸缩",
     "Meson引擎"
@@ -8487,7 +8487,7 @@
    "productCenter": "base",
    "product": "Meson",
    "date": "2026-06-18",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2696192",
    "verify": "",
@@ -8517,7 +8517,7 @@
    "topic": "你的AI为什么总落不了地？腾讯云DataBuddy用DIOps给了一种解法",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "Data+AI",
     "DIOps",
     "智能体"
@@ -8525,7 +8525,7 @@
    "productCenter": "wedata",
    "product": "DataBuddy",
    "date": "2026-06-26",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2703727",
    "verify": "",
@@ -8551,7 +8551,7 @@
    "topic": "让数据平台为Agent而生：存储智能与下一代Agentic Lakehouse",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "多模态数据湖",
     "AI数据底座",
     "TCIceberg"
@@ -8559,7 +8559,7 @@
    "productCenter": "base",
    "product": "TCLake",
    "date": "2026-06-26",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2703775",
    "verify": "",
@@ -8619,14 +8619,14 @@
    "topic": "数据智能：构建可信、可控、可演进的Data Agent",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "NL2SQL",
     "数据分析智能体"
    ],
    "productCenter": "base",
    "product": "TCDataAgent",
    "date": "2026-07-03",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2703714",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/162556410",
@@ -8687,7 +8687,7 @@
    "topic": "别再写SQL了！DataBuddy数据工程实践指南来了",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "Data+AI",
     "DIOps",
     "智能体"
@@ -8695,7 +8695,7 @@
    "productCenter": "wedata",
    "product": "DataBuddy",
    "date": "2026-07-10",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2708032",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/162768677",
@@ -8760,7 +8760,7 @@
    "topic": "从「人操作工具」到「Agent替人干活」：拆解DataBuddy的三大设计哲学",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "Data+AI",
     "DIOps",
     "智能体"
@@ -8768,7 +8768,7 @@
    "productCenter": "wedata",
    "product": "DataBuddy",
    "date": "2026-07-17",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2712712",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/163035693",
@@ -8830,14 +8830,14 @@
    "topic": "越智能，越难运维？数据平台需要新一代系统智能升级",
    "summary": "AI 驱动大数据自治运维（调优/运维/预测三 Agent）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "AIOps",
     "智能运维"
    ],
    "productCenter": "base",
    "product": "TCInsight",
    "date": "2026-07-17",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2712710",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/163040173",
@@ -8935,7 +8935,7 @@
    "topic": "从多模态数据处理到模型训练：腾讯云EMR-Ray打通Data+AI全流程",
    "summary": "面向 Data+AI 的数据智能平台（Hadoop/Spark/Meson/Xpark/TCRay，CPU+GPU 混合调度）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "存算分离",
     "弹性伸缩",
     "Meson引擎"
@@ -8943,7 +8943,7 @@
    "productCenter": "base",
    "product": "EMR",
    "date": "2026-08-05",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2721270",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/163442196",
@@ -8971,7 +8971,7 @@
    "topic": "基于Ray构建企业级多模态数据智算平台与一体化实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -8979,7 +8979,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-08-05",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2721326",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/163431665",
@@ -9180,7 +9180,7 @@
    "topic": "AI时代的数据基础设施展望",
    "summary": "腾讯云大数据跨中心内容（品牌 / 综述 / 行业观点 / 活动）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "品牌综述",
     "行业观点",
     "Data+AI"
@@ -9188,7 +9188,7 @@
    "productCenter": "zonghe",
    "product": "综合",
    "date": "2026-08-26",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2732191",
    "verify": "https://blog.csdn.net/cloudbigdata/article/details/164088419",
@@ -9276,7 +9276,7 @@
    "topic": "AI Native数据湖的Spark+Ray一体化实践",
    "summary": "统一多模态智能数据湖底座（TCIceberg + Lance 兼容 + 智能自治）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "多模态数据湖",
     "AI数据底座",
     "TCIceberg"
@@ -9284,7 +9284,7 @@
    "productCenter": "base",
    "product": "TCLake",
    "date": "2026-09-01",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2735432",
    "verify": "",
@@ -9310,7 +9310,7 @@
    "topic": "DataBuddy数据语义驱动的企业Agent Runtime实践",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "Data+AI",
     "DIOps",
     "智能体"
@@ -9318,7 +9318,7 @@
    "productCenter": "wedata",
    "product": "DataBuddy",
    "date": "2026-09-01",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2735067",
    "verify": "",
@@ -9342,7 +9342,7 @@
    "topic": "TBDS+统一推理服务：加速企业级大模型与异构算力的深度融合落地",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -9350,7 +9350,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-09-01",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2735091",
    "verify": "",
@@ -9438,7 +9438,7 @@
    "topic": "智能数据湖计算AI DLC三大核心引擎解读:TCRay/Xpark/Meson",
    "summary": "Serverless 数据湖分析与计算服务（Spark + TC-Iceberg + Alluxio）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "实时湖仓",
     "Iceberg",
     "Serverless"
@@ -9446,7 +9446,7 @@
    "productCenter": "base",
    "product": "TCRay",
    "date": "2026-09-08",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2738960",
    "verify": "",
@@ -9474,7 +9474,7 @@
    "topic": "Search AI Engine：腾讯云ES千亿级混合检索架构演进",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自研内核",
     "向量检索",
     "RAG"
@@ -9482,7 +9482,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2026-09-10",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2740661",
    "verify": "",
@@ -9607,7 +9607,7 @@
    "topic": "从上线到长期运营：TBDS+企业级管控如何应对五类长期运营挑战",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -9615,7 +9615,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-09-24",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/166487433",
    "verify": "",
@@ -9640,7 +9640,7 @@
    "topic": "从推理到构建：腾讯云ES如何让企业Agent从「能用」走向「好用」",
    "summary": "全托管海量数据检索分析 + RAG（Elasticsearch 自研内核 + 混合搜索）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "自研内核",
     "向量检索",
     "RAG"
@@ -9648,7 +9648,7 @@
    "productCenter": "base",
    "product": "ES",
    "date": "2026-09-24",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://blog.csdn.net/cloudbigdata/article/details/166487254",
    "verify": "",
@@ -9705,14 +9705,14 @@
    "topic": "从辅助驾驶到自主闭环：腾讯云ES的Agentic AIOps实践",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "NL2SQL",
     "数据分析智能体"
    ],
    "productCenter": "base",
    "product": "ES",
    "date": "2026-10-13",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2760438",
    "verify": "",
@@ -9736,7 +9736,7 @@
    "topic": "本体立骨架，语义供刻度——DataBuddy对企业AI语义架构的一次完整回答",
    "summary": "面向 Data+AI 的一站式数据开发治理智能体平台（WeData 旗下，DIOps 体系）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "Data+AI",
     "DIOps",
     "智能体"
@@ -9744,7 +9744,7 @@
    "productCenter": "wedata",
    "product": "DataBuddy",
    "date": "2026-10-13",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2760450",
    "verify": "",
@@ -9864,14 +9864,14 @@
    "topic": "打造你的数据虚拟员工：腾讯云TCDataAgent数据智能解决方案",
    "summary": "数据分析智能体（NL2SQL 全球前三、国内第一）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "NL2SQL",
     "数据分析智能体"
    ],
    "productCenter": "base",
    "product": "TCDataAgent",
    "date": "2026-10-22",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2767006",
    "verify": "",
@@ -10157,7 +10157,7 @@
    "topic": "从模型文件到生产服务：腾讯云TBDS统一推理服务平台的企业实践",
    "summary": "企业级私有化大数据处理套件（湖仓一体 + 金融信创）",
    "tags": [
-    "品牌发布",
+    "技术干货",
     "私有化",
     "信创",
     "湖仓一体"
@@ -10165,7 +10165,7 @@
    "productCenter": "tbds",
    "product": "TBDS",
    "date": "2026-11-24",
-   "abc": "B",
+   "abc": "C",
    "platform": "腾讯云大数据 公众号",
    "link": "https://cloud.tencent.com/developer/article/2792665",
    "verify": "",
